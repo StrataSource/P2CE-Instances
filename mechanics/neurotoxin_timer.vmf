@@ -1,0 +1,340 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10985"
+	"mapversion" "19"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "1"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(64.407 175.949 105.153)"
+			"angle" "[15.1999 -109.984 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(192.874 -67.311 0)"
+			"zoom" "3.20981"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(0 5.505 82.3374)"
+			"zoom" "1.07494"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(171.237 0 74.7113)"
+			"zoom" "1.54794"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "19"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"enablelightbounce" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"ignorenormals" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"model" "models/props_bts/glados_screenborder_curve.mdl"
+	"preventpropcombine" "0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"screenspacefade" "0"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 8 60"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "57"
+	"classname" "vgui_neurotoxin_countdown"
+	"angles" "0 90 0"
+	"countdown" "$initialtime"
+	"height" "96"
+	"targetname" "timer"
+	"width" "192"
+	"origin" "96 21 12"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "97"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "enable"
+	connections
+	{
+		"OnTrigger" "timerEnable0-1"
+		"OnTrigger" "actual_timerEnable0-1"
+	}
+	"origin" "-96 32 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "172"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "disable"
+	connections
+	{
+		"OnTrigger" "timerDisable0-1"
+		"OnTrigger" "actual_timerDisable0-1"
+	}
+	"origin" "-80 32 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "182"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "pause"
+	connections
+	{
+		"OnTrigger" "timerPause0-1"
+		"OnTrigger" "actual_timerDisable0-1"
+	}
+	"origin" "-80 32 24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "188"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "resume"
+	connections
+	{
+		"OnTrigger" "timerResume0-1"
+		"OnTrigger" "actual_timerEnable0-1"
+	}
+	"origin" "-96 32 24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "202"
+	"classname" "func_instance_parms"
+	"parm1" "$initialtime float 60"
+	"parm2" "$time1 float 120"
+	"parm3" "$time2 float 180"
+	connections
+	{
+		"OnTrigger" "timerResume0-1"
+	}
+	"origin" "-96 32 40"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "221"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "settime1"
+	connections
+	{
+		"OnTrigger" "timerSetTime$time10-1"
+		"OnTrigger" "actual_timerRefireTime$time10-1"
+	}
+	"origin" "-80 32 72"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "229"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "settime2"
+	connections
+	{
+		"OnTrigger" "timerSetTime$time20-1"
+		"OnTrigger" "actual_timerRefireTime$time20-1"
+	}
+	"origin" "-80 32 88"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "267"
+	"classname" "func_instance_io_proxy"
+	"targetname" "proxy"
+	connections
+	{
+		"OnProxyRelay" "settime1Trigger0-1"
+		"OnProxyRelay" "settime2Trigger0-1"
+		"OnProxyRelay" "pauseTrigger0-1"
+		"OnProxyRelay" "resumeTrigger0-1"
+		"OnProxyRelay" "enableTrigger0-1"
+		"OnProxyRelay" "disableTrigger0-1"
+	}
+	"origin" "-96 32 56"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "306"
+	"classname" "logic_timer"
+	"angles" "0 0 0"
+	"refiretime" "$initialtime"
+	"spawnflags" "0"
+	"startdisabled" "1"
+	"targetname" "actual_timer"
+	"userandomtime" "0"
+	connections
+	{
+		"OnTimer" "ontimerTrigger0-1"
+		"OnTimer" "!selfDisable0-1"
+	}
+	"origin" "-96 32 72"
+	editor
+	{
+		"color" "0 100 250"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1000]"
+	}
+}
+entity
+{
+	"id" "329"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "ontimer"
+	connections
+	{
+		"OnTrigger" "proxyProxyRelay10-1"
+	}
+	"origin" "-96 32 88"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

@@ -1,0 +1,985 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10985"
+	"mapversion" "12"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "8"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(193.565 -40.9907 196.764)"
+			"angle" "[18.0001 154.401 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(21.3435 -26.2975 65536)"
+			"zoom" "2.22902"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65536 38.4626 164.235)"
+			"zoom" "5.54653"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(55.5684 -65536 151.329)"
+			"zoom" "6.65583"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "12"
+	"classname" "worldspawn"
+	"skyname" "sky_black_nofog"
+	"maxpropscreenwidth" "-1"
+	"detailvbsp" "detail.vbsp"
+	"detailmaterial" "detail/detailsprites"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_testchamber_door"
+	"AllowSilentDissolve" "1"
+	"angles" "0 0 0"
+	"areaportalfadeend" "0"
+	"areaportalfadestart" "0"
+	"body" "0"
+	"collisiongroup" "0"
+	"defaultanim" "idleclose"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"effects" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"glowcolor" "255 255 255"
+	"glowdist" "1024"
+	"glowenabled" "0"
+	"glowstyle" "0"
+	"locked" "0"
+	"model" "models/props/portal_door_combined.mdl"
+	"open" "0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"setbodygroup" "0"
+	"shadowdepthnocache" "0"
+	"solid" "6"
+	"targetname" "door"
+	"texframeindex" "0"
+	"useareaportalfade" "0"
+	"viewhideflags" "0"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "99"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"ignorenormals" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"model" "models/props/sign_frame02/sign_frame02.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"screenspacefade" "0"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "20 0 144"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[2500 31500]"
+	}
+}
+entity
+{
+	"id" "131"
+	"classname" "func_instance"
+	"angles" "-0 0 0"
+	"file" "p2ce-instances/coop/coop_camera.vmf"
+	"fixup_style" "0"
+	"targetname" "door_camera"
+	"origin" "25 48 144"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1000]"
+	}
+}
+entity
+{
+	"id" "176"
+	"classname" "trigger_playerteam"
+	"collisiongroup" "0"
+	"origin" "176 0 64"
+	"solid" "6"
+	"spawnflags" "4096"
+	"StartDisabled" "$start_locked"
+	"target_team" "0"
+	"targetname" "door_trigger"
+	"trigger_once" "0"
+	connections
+	{
+		"OnStartTouchBluePlayer" "blue_ready_rlTrigger0-1"
+		"OnEndTouchBluePlayer" "blue_unready_rlTrigger0-1"
+		"OnStartTouchOrangePlayer" "orange_ready_rlTrigger0-1"
+		"OnEndTouchOrangePlayer" "orange_unready_rlTrigger0-1"
+	}
+	solid
+	{
+		"id" "171"
+		side
+		{
+			"id" "36"
+			"plane" "(16 -128 128) (16 128 128) (336 128 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 -128 128"
+				"point" "1 16 128 128"
+				"point" "2 336 128 128"
+				"point" "3 336 -128 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "35"
+			"plane" "(336 -128 0) (336 128 0) (16 128 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 336 -128 0"
+				"point" "1 336 128 0"
+				"point" "2 16 128 0"
+				"point" "3 16 -128 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "34"
+			"plane" "(16 -128 128) (336 -128 128) (336 -128 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 -128 128"
+				"point" "1 336 -128 128"
+				"point" "2 336 -128 0"
+				"point" "3 16 -128 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "33"
+			"plane" "(16 128 0) (336 128 0) (336 128 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 128 0"
+				"point" "1 336 128 0"
+				"point" "2 336 128 128"
+				"point" "3 16 128 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "32"
+			"plane" "(16 128 128) (16 -128 128) (16 -128 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 128 128"
+				"point" "1 16 -128 128"
+				"point" "2 16 -128 0"
+				"point" "3 16 128 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "31"
+			"plane" "(336 128 0) (336 -128 0) (336 -128 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 336 128 0"
+				"point" "1 336 -128 0"
+				"point" "2 336 -128 128"
+				"point" "3 336 128 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "185"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "blue_ready_rl"
+	connections
+	{
+		"OnTrigger" "door_camerainstance:look_at_blue;Trigger0-1"
+		"OnTrigger" "blue_texturetoggleSetTextureIndex10-1"
+		"OnTrigger" "door_gateSetStateA10-1"
+		"OnTrigger" "pos_sfxPlaySound0-1"
+	}
+	"origin" "24 -56 120"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4000]"
+	}
+}
+entity
+{
+	"id" "212"
+	"classname" "env_texturetoggle"
+	"angles" "0 0 0"
+	"target" "blue_sign"
+	"targetname" "blue_texturetoggle"
+	"origin" "24 8 120"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4500]"
+	}
+}
+entity
+{
+	"id" "229"
+	"classname" "func_brush"
+	"_minlight" "0"
+	"collisiongroup" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"disableshadowdepth" "0"
+	"drawinfastreflection" "0"
+	"effects" "0"
+	"invert_exclusion" "0"
+	"origin" "18 18 144"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"shadowdepthnocache" "0"
+	"solid" "6"
+	"solidbsp" "1"
+	"solidity" "0"
+	"spawnflags" "2"
+	"startdisabled" "0"
+	"targetname" "blue_sign"
+	"viewhideflags" "0"
+	"vrad_brush_cast_shadows" "0"
+	solid
+	{
+		"id" "161"
+		side
+		{
+			"id" "42"
+			"plane" "(16 34 160) (20 34 160) (20 2 160)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 34 160"
+				"point" "1 20 34 160"
+				"point" "2 20 2 160"
+				"point" "3 16 2 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "41"
+			"plane" "(16 2 128) (20 2 128) (20 34 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 2 128"
+				"point" "1 20 2 128"
+				"point" "2 20 34 128"
+				"point" "3 16 34 128"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "40"
+			"plane" "(16 34 160) (16 2 160) (16 2 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 34 160"
+				"point" "1 16 2 160"
+				"point" "2 16 2 128"
+				"point" "3 16 34 128"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "39"
+			"plane" "(20 34 128) (20 2 128) (20 2 160)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 20 34 128"
+				"point" "1 20 2 128"
+				"point" "2 20 2 160"
+				"point" "3 20 34 160"
+			}
+			"material" "SIGNAGE/SIGNAGE_COOP_TEAMDOOR_BLUE"
+			"uaxis" "[0 1 0 -8] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "38"
+			"plane" "(20 34 160) (16 34 160) (16 34 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 20 34 160"
+				"point" "1 16 34 160"
+				"point" "2 16 34 128"
+				"point" "3 20 34 128"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "37"
+			"plane" "(20 2 128) (16 2 128) (16 2 160)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 20 2 128"
+				"point" "1 16 2 128"
+				"point" "2 16 2 160"
+				"point" "3 20 2 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 5000]"
+	}
+}
+entity
+{
+	"id" "263"
+	"classname" "env_texturetoggle"
+	"angles" "0 0 0"
+	"target" "orange_sign"
+	"targetname" "orange_texturetoggle"
+	"origin" "24 -8 120"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4500]"
+	}
+}
+entity
+{
+	"id" "273"
+	"classname" "func_brush"
+	"_minlight" "0"
+	"collisiongroup" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"disableshadowdepth" "0"
+	"drawinfastreflection" "0"
+	"effects" "0"
+	"invert_exclusion" "0"
+	"origin" "18 -18 144"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"shadowdepthnocache" "0"
+	"solid" "6"
+	"solidbsp" "1"
+	"solidity" "0"
+	"spawnflags" "2"
+	"startdisabled" "0"
+	"targetname" "orange_sign"
+	"viewhideflags" "0"
+	"vrad_brush_cast_shadows" "0"
+	solid
+	{
+		"id" "162"
+		side
+		{
+			"id" "48"
+			"plane" "(20 -34 128) (16 -34 128) (16 -34 160)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 20 -34 128"
+				"point" "1 16 -34 128"
+				"point" "2 16 -34 160"
+				"point" "3 20 -34 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "47"
+			"plane" "(20 -2 160) (16 -2 160) (16 -2 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 20 -2 160"
+				"point" "1 16 -2 160"
+				"point" "2 16 -2 128"
+				"point" "3 20 -2 128"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "46"
+			"plane" "(20 -2 128) (20 -34 128) (20 -34 160)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 20 -2 128"
+				"point" "1 20 -34 128"
+				"point" "2 20 -34 160"
+				"point" "3 20 -2 160"
+			}
+			"material" "SIGNAGE/SIGNAGE_COOP_TEAMDOOR_ORANGE"
+			"uaxis" "[0 1 0 8] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "45"
+			"plane" "(16 -2 160) (16 -34 160) (16 -34 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 -2 160"
+				"point" "1 16 -34 160"
+				"point" "2 16 -34 128"
+				"point" "3 16 -2 128"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "44"
+			"plane" "(16 -34 128) (20 -34 128) (20 -2 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 -34 128"
+				"point" "1 20 -34 128"
+				"point" "2 20 -2 128"
+				"point" "3 16 -2 128"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "43"
+			"plane" "(16 -2 160) (20 -2 160) (20 -34 160)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 16 -2 160"
+				"point" "1 20 -2 160"
+				"point" "2 20 -34 160"
+				"point" "3 16 -34 160"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 5500]"
+	}
+}
+entity
+{
+	"id" "297"
+	"classname" "logic_gate"
+	"angles" "0 0 0"
+	"mode" "0"
+	"spawnflags" "0"
+	"startdisabled" "0"
+	"targetname" "door_gate"
+	connections
+	{
+		"OnResultTrue" "door_camerainstance:make_neutral;Trigger0-1"
+		"OnResultTrue" "door_triggerKill0-1"
+		"OnResultTrue" "doorOpen0-1"
+	}
+	"origin" "24 0 48"
+	editor
+	{
+		"color" "255 123 2"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 6000]"
+	}
+}
+entity
+{
+	"id" "324"
+	"classname" "ambient_generic"
+	"angles" "0 0 0"
+	"cspinup" "0"
+	"fadeinsecs" "0"
+	"fadeoutsecs" "0"
+	"haddons_enabled" "-1"
+	"haddons_infrange" "-1"
+	"haddons_mode" "-1"
+	"health" "10"
+	"lfomodpitch" "0"
+	"lfomodvol" "0"
+	"lforate" "0"
+	"lfotype" "0"
+	"message" "Portal.button_down"
+	"pitch" "100"
+	"pitchstart" "100"
+	"preset" "0"
+	"radius" "1250"
+	"soundflags" "0"
+	"sourceentityname" "door"
+	"spawnflags" "48"
+	"spindown" "0"
+	"spinup" "0"
+	"targetname" "pos_sfx"
+	"volstart" "0"
+	"origin" "24 -8 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 6500]"
+	}
+}
+entity
+{
+	"id" "355"
+	"classname" "ambient_generic"
+	"angles" "0 0 0"
+	"cspinup" "0"
+	"fadeinsecs" "0"
+	"fadeoutsecs" "0"
+	"haddons_enabled" "-1"
+	"haddons_infrange" "-1"
+	"haddons_mode" "-1"
+	"health" "10"
+	"lfomodpitch" "0"
+	"lfomodvol" "0"
+	"lforate" "0"
+	"lfotype" "0"
+	"message" "Portal.button_up"
+	"pitch" "100"
+	"pitchstart" "100"
+	"preset" "0"
+	"radius" "1250"
+	"soundflags" "0"
+	"sourceentityname" "door"
+	"spawnflags" "48"
+	"spindown" "0"
+	"spinup" "0"
+	"targetname" "neg_sfx"
+	"volstart" "0"
+	"origin" "24 8 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 6500]"
+	}
+}
+entity
+{
+	"id" "399"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "blue_unready_rl"
+	connections
+	{
+		"OnTrigger" "door_camerainstance:stop_looking;Trigger0-1"
+		"OnTrigger" "blue_texturetoggleSetTextureIndex00-1"
+		"OnTrigger" "door_gateSetStateA00-1"
+		"OnTrigger" "neg_sfxPlaySound0-1"
+	}
+	"origin" "24 -56 104"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4000]"
+	}
+}
+entity
+{
+	"id" "415"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "orange_unready_rl"
+	connections
+	{
+		"OnTrigger" "door_camerainstance:stop_looking;Trigger0-1"
+		"OnTrigger" "orange_texturetoggleSetTextureIndex00-1"
+		"OnTrigger" "door_gateSetStateB00-1"
+		"OnTrigger" "neg_sfxPlaySound0-1"
+	}
+	"origin" "24 -40 104"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4000]"
+	}
+}
+entity
+{
+	"id" "417"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "orange_ready_rl"
+	connections
+	{
+		"OnTrigger" "door_camerainstance:look_at_orange;Trigger0-1"
+		"OnTrigger" "orange_texturetoggleSetTextureIndex10-1"
+		"OnTrigger" "door_gateSetStateB10-1"
+		"OnTrigger" "pos_sfxPlaySound0-1"
+	}
+	"origin" "24 -40 120"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4000]"
+	}
+}
+entity
+{
+	"id" "479"
+	"classname" "func_instance_io_proxy"
+	"targetname" "proxy"
+	connections
+	{
+		"OnProxyRelay" "closeTrigger0-1"
+		"OnProxyRelay" "unlockTrigger0-1"
+		"OnProxyRelay" "lockTrigger0-1"
+	}
+	"origin" "24 -40 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7000]"
+	}
+}
+entity
+{
+	"id" "498"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "close"
+	connections
+	{
+		"OnTrigger" "doorClose0-1"
+	}
+	"origin" "24 -40 24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7000]"
+	}
+}
+entity
+{
+	"id" "523"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "unlock"
+	connections
+	{
+		"OnTrigger" "door_triggerEnable0-1"
+	}
+	"origin" "24 -40 40"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7000]"
+	}
+}
+entity
+{
+	"id" "529"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "lock"
+	connections
+	{
+		"OnTrigger" "door_triggerDisable0-1"
+	}
+	"origin" "24 -40 56"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7000]"
+	}
+}
+entity
+{
+	"id" "539"
+	"classname" "func_instance_parms"
+	"parm1" "$start_locked boolean 0"
+	"origin" "24 40 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7000]"
+	}
+}
+entity
+{
+	"id" "554"
+	"classname" "hammer_notes"
+	"angles" "-0 -180 0"
+	"color" "255 255 255"
+	"message" "> $start_locked(boolean): Whether the door sensor"
+	"textsize" "5"
+	"origin" "24 -80 176"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7500]"
+	}
+}
+entity
+{
+	"id" "631"
+	"classname" "hammer_notes"
+	"angles" "-0 180 0"
+	"color" "255 255 255"
+	"message" "> starts disabled, and needs to be 'unlocked'."
+	"textsize" "5"
+	"origin" "24 -80 168"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7500]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

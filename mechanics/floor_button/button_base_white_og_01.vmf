@@ -1,0 +1,4478 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10953"
+	"mapversion" "15"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "8"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(148.194 -32.9922 -17.7922)"
+			"angle" "[-13.2 162.401 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(74.2334 5.12255 0)"
+			"zoom" "2.67483"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(0 -19.2147 1.81995)"
+			"zoom" "3.20979"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(123.907 0 -11.2534)"
+			"zoom" "1.28994"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "15"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "563"
+	"classname" "func_noportal_volume"
+	"collisiongroup" "0"
+	"origin" "0 0 12"
+	"solid" "6"
+	"spawnflags" "0"
+	solid
+	{
+		"id" "561"
+		side
+		{
+			"id" "546"
+			"plane" "(-64 64 16) (64 64 16) (64 -64 16)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 16"
+				"point" "1 64 64 16"
+				"point" "2 64 -64 16"
+				"point" "3 -64 -64 16"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "545"
+			"plane" "(-64 -64 8) (64 -64 8) (64 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -64 8"
+				"point" "1 64 -64 8"
+				"point" "2 64 64 8"
+				"point" "3 -64 64 8"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "544"
+			"plane" "(-64 64 16) (-64 -64 16) (-64 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 16"
+				"point" "1 -64 -64 16"
+				"point" "2 -64 -64 8"
+				"point" "3 -64 64 8"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "543"
+			"plane" "(64 64 8) (64 -64 8) (64 -64 16)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 64 8"
+				"point" "1 64 -64 8"
+				"point" "2 64 -64 16"
+				"point" "3 64 64 16"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "542"
+			"plane" "(64 64 16) (-64 64 16) (-64 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 64 16"
+				"point" "1 -64 64 16"
+				"point" "2 -64 64 8"
+				"point" "3 64 64 8"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "541"
+			"plane" "(64 -64 8) (-64 -64 8) (-64 -64 16)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -64 8"
+				"point" "1 -64 -64 8"
+				"point" "2 -64 -64 16"
+				"point" "3 64 -64 16"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "494"
+	"classname" "func_detail"
+	solid
+	{
+		"id" "495"
+		side
+		{
+			"id" "396"
+			"plane" "(-32 -33 8) (-38 -26 8) (-38 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -32 -33 8"
+				"point" "1 -38 -26 8"
+				"point" "2 -38 -26 6"
+				"point" "3 -32 -33 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "395"
+			"plane" "(-64 -64 8) (-64 -64 6) (-64 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -64 8"
+				"point" "1 -64 -64 6"
+				"point" "2 -64 -26 6"
+				"point" "3 -64 -26 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "394"
+			"plane" "(-64 -26 8) (-64 -26 6) (-38 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -26 8"
+				"point" "1 -64 -26 6"
+				"point" "2 -38 -26 6"
+				"point" "3 -38 -26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "393"
+			"plane" "(-32 -33 6) (-38 -26 6) (-64 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -32 -33 6"
+				"point" "1 -38 -26 6"
+				"point" "2 -64 -26 6"
+				"point" "3 -64 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "392"
+			"plane" "(-64 -64 8) (-64 -26 8) (-38 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -64 8"
+				"point" "1 -64 -26 8"
+				"point" "2 -38 -26 8"
+				"point" "3 -32 -33 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "391"
+			"plane" "(-32 -33 8) (-32 -33 6) (-64 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -32 -33 8"
+				"point" "1 -32 -33 6"
+				"point" "2 -64 -64 6"
+				"point" "3 -64 -64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "496"
+		side
+		{
+			"id" "402"
+			"plane" "(-38 -26 6) (-64 -26 6) (-64 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -38 -26 6"
+				"point" "1 -64 -26 6"
+				"point" "2 -64 -26 8"
+				"point" "3 -38 -26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "401"
+			"plane" "(-64 -19 8) (-42 -19 8) (-38 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -19 8"
+				"point" "1 -42 -19 8"
+				"point" "2 -38 -26 8"
+				"point" "3 -64 -26 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "400"
+			"plane" "(-42 -19 6) (-64 -19 6) (-64 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 -19 6"
+				"point" "1 -64 -19 6"
+				"point" "2 -64 -26 6"
+				"point" "3 -38 -26 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "399"
+			"plane" "(-64 -19 6) (-42 -19 6) (-42 -19 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -19 6"
+				"point" "1 -42 -19 6"
+				"point" "2 -42 -19 8"
+				"point" "3 -64 -19 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "398"
+			"plane" "(-64 -26 6) (-64 -19 6) (-64 -19 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -26 6"
+				"point" "1 -64 -19 6"
+				"point" "2 -64 -19 8"
+				"point" "3 -64 -26 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "397"
+			"plane" "(-42 -19 8) (-42 -19 6) (-38 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 -19 8"
+				"point" "1 -42 -19 6"
+				"point" "2 -38 -26 6"
+				"point" "3 -38 -26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "497"
+		side
+		{
+			"id" "408"
+			"plane" "(-64 -13 8) (-44 -13 8) (-44 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -13 8"
+				"point" "1 -44 -13 8"
+				"point" "2 -44 -13 6"
+				"point" "3 -64 -13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "407"
+			"plane" "(-44 -13 8) (-64 -13 8) (-64 -7 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -44 -13 8"
+				"point" "1 -64 -13 8"
+				"point" "2 -64 -7 8"
+				"point" "3 -45 -7 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "406"
+			"plane" "(-64 -13 6) (-44 -13 6) (-45 -7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -13 6"
+				"point" "1 -44 -13 6"
+				"point" "2 -45 -7 6"
+				"point" "3 -64 -7 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "405"
+			"plane" "(-45 -7 8) (-64 -7 8) (-64 -7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -45 -7 8"
+				"point" "1 -64 -7 8"
+				"point" "2 -64 -7 6"
+				"point" "3 -45 -7 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "404"
+			"plane" "(-64 -7 8) (-64 -13 8) (-64 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -7 8"
+				"point" "1 -64 -13 8"
+				"point" "2 -64 -13 6"
+				"point" "3 -64 -7 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "403"
+			"plane" "(-44 -13 6) (-44 -13 8) (-45 -7 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -44 -13 6"
+				"point" "1 -44 -13 8"
+				"point" "2 -45 -7 8"
+				"point" "3 -45 -7 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "498"
+		side
+		{
+			"id" "414"
+			"plane" "(-42 -19 6) (-42 -19 8) (-44 -13 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 -19 6"
+				"point" "1 -42 -19 8"
+				"point" "2 -44 -13 8"
+				"point" "3 -44 -13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "413"
+			"plane" "(-64 -13 8) (-64 -19 8) (-64 -19 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -13 8"
+				"point" "1 -64 -19 8"
+				"point" "2 -64 -19 6"
+				"point" "3 -64 -13 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "412"
+			"plane" "(-44 -13 8) (-64 -13 8) (-64 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -44 -13 8"
+				"point" "1 -64 -13 8"
+				"point" "2 -64 -13 6"
+				"point" "3 -44 -13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "411"
+			"plane" "(-64 -19 6) (-42 -19 6) (-44 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -19 6"
+				"point" "1 -42 -19 6"
+				"point" "2 -44 -13 6"
+				"point" "3 -64 -13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "410"
+			"plane" "(-42 -19 8) (-64 -19 8) (-64 -13 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 -19 8"
+				"point" "1 -64 -19 8"
+				"point" "2 -64 -13 8"
+				"point" "3 -44 -13 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "409"
+			"plane" "(-64 -19 8) (-42 -19 8) (-42 -19 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -19 8"
+				"point" "1 -42 -19 8"
+				"point" "2 -42 -19 6"
+				"point" "3 -64 -19 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "499"
+		side
+		{
+			"id" "420"
+			"plane" "(-64 -64 8) (-64 -64 6) (-32 -33 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -64 8"
+				"point" "1 -64 -64 6"
+				"point" "2 -32 -33 6"
+				"point" "3 -32 -33 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "419"
+			"plane" "(-32 -33 8) (-26 -38 8) (-26 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -32 -33 8"
+				"point" "1 -26 -38 8"
+				"point" "2 -26 -64 8"
+				"point" "3 -64 -64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "418"
+			"plane" "(-64 -64 6) (-26 -64 6) (-26 -38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -64 6"
+				"point" "1 -26 -64 6"
+				"point" "2 -26 -38 6"
+				"point" "3 -32 -33 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "417"
+			"plane" "(-26 -38 8) (-26 -38 6) (-26 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -26 -38 8"
+				"point" "1 -26 -38 6"
+				"point" "2 -26 -64 6"
+				"point" "3 -26 -64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "416"
+			"plane" "(-26 -64 8) (-26 -64 6) (-64 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -26 -64 8"
+				"point" "1 -26 -64 6"
+				"point" "2 -64 -64 6"
+				"point" "3 -64 -64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "415"
+			"plane" "(-32 -33 6) (-26 -38 6) (-26 -38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -32 -33 6"
+				"point" "1 -26 -38 6"
+				"point" "2 -26 -38 8"
+				"point" "3 -32 -33 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "500"
+		side
+		{
+			"id" "426"
+			"plane" "(-19 -42 6) (-19 -42 8) (-26 -38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -42 6"
+				"point" "1 -19 -42 8"
+				"point" "2 -26 -38 8"
+				"point" "3 -26 -38 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "425"
+			"plane" "(-19 -64 6) (-26 -64 6) (-26 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -64 6"
+				"point" "1 -26 -64 6"
+				"point" "2 -26 -64 8"
+				"point" "3 -19 -64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "424"
+			"plane" "(-19 -42 6) (-19 -64 6) (-19 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -42 6"
+				"point" "1 -19 -64 6"
+				"point" "2 -19 -64 8"
+				"point" "3 -19 -42 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "423"
+			"plane" "(-19 -64 6) (-19 -42 6) (-26 -38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -64 6"
+				"point" "1 -19 -42 6"
+				"point" "2 -26 -38 6"
+				"point" "3 -26 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "422"
+			"plane" "(-19 -42 8) (-19 -64 8) (-26 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -42 8"
+				"point" "1 -19 -64 8"
+				"point" "2 -26 -64 8"
+				"point" "3 -26 -38 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "421"
+			"plane" "(-26 -64 6) (-26 -38 6) (-26 -38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -26 -64 6"
+				"point" "1 -26 -38 6"
+				"point" "2 -26 -38 8"
+				"point" "3 -26 -64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "501"
+		side
+		{
+			"id" "432"
+			"plane" "(-19 -42 8) (-19 -64 8) (-19 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -42 8"
+				"point" "1 -19 -64 8"
+				"point" "2 -19 -64 6"
+				"point" "3 -19 -42 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "431"
+			"plane" "(-19 -64 8) (-19 -42 8) (-13 -44 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -64 8"
+				"point" "1 -19 -42 8"
+				"point" "2 -13 -44 8"
+				"point" "3 -13 -64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "430"
+			"plane" "(-19 -42 6) (-19 -64 6) (-13 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -42 6"
+				"point" "1 -19 -64 6"
+				"point" "2 -13 -64 6"
+				"point" "3 -13 -44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "429"
+			"plane" "(-13 -64 8) (-13 -44 8) (-13 -44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 -64 8"
+				"point" "1 -13 -44 8"
+				"point" "2 -13 -44 6"
+				"point" "3 -13 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "428"
+			"plane" "(-19 -64 8) (-13 -64 8) (-13 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -64 8"
+				"point" "1 -13 -64 8"
+				"point" "2 -13 -64 6"
+				"point" "3 -19 -64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "427"
+			"plane" "(-19 -42 8) (-19 -42 6) (-13 -44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 -42 8"
+				"point" "1 -19 -42 6"
+				"point" "2 -13 -44 6"
+				"point" "3 -13 -44 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "502"
+		side
+		{
+			"id" "438"
+			"plane" "(-13 -44 8) (-13 -44 6) (-7 -45 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 -44 8"
+				"point" "1 -13 -44 6"
+				"point" "2 -7 -45 6"
+				"point" "3 -7 -45 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "437"
+			"plane" "(-13 -64 8) (-7 -64 8) (-7 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 -64 8"
+				"point" "1 -7 -64 8"
+				"point" "2 -7 -64 6"
+				"point" "3 -13 -64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "436"
+			"plane" "(-7 -64 8) (-7 -45 8) (-7 -45 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -7 -64 8"
+				"point" "1 -7 -45 8"
+				"point" "2 -7 -45 6"
+				"point" "3 -7 -64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "435"
+			"plane" "(-13 -44 6) (-13 -64 6) (-7 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 -44 6"
+				"point" "1 -13 -64 6"
+				"point" "2 -7 -64 6"
+				"point" "3 -7 -45 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "434"
+			"plane" "(-13 -64 8) (-13 -44 8) (-7 -45 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 -64 8"
+				"point" "1 -13 -44 8"
+				"point" "2 -7 -45 8"
+				"point" "3 -7 -64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "433"
+			"plane" "(-13 -44 8) (-13 -64 8) (-13 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 -44 8"
+				"point" "1 -13 -64 8"
+				"point" "2 -13 -64 6"
+				"point" "3 -13 -44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "531"
+		side
+		{
+			"id" "492"
+			"plane" "(-33 32 8) (-33 32 6) (-64 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -33 32 8"
+				"point" "1 -33 32 6"
+				"point" "2 -64 64 6"
+				"point" "3 -64 64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "491"
+			"plane" "(-64 64 8) (-26 64 8) (-26 38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 8"
+				"point" "1 -26 64 8"
+				"point" "2 -26 38 8"
+				"point" "3 -33 32 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "490"
+			"plane" "(-33 32 6) (-26 38 6) (-26 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -33 32 6"
+				"point" "1 -26 38 6"
+				"point" "2 -26 64 6"
+				"point" "3 -64 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "489"
+			"plane" "(-26 64 8) (-26 64 6) (-26 38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -26 64 8"
+				"point" "1 -26 64 6"
+				"point" "2 -26 38 6"
+				"point" "3 -26 38 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "488"
+			"plane" "(-64 64 8) (-64 64 6) (-26 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 8"
+				"point" "1 -64 64 6"
+				"point" "2 -26 64 6"
+				"point" "3 -26 64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "487"
+			"plane" "(-33 32 8) (-26 38 8) (-26 38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -33 32 8"
+				"point" "1 -26 38 8"
+				"point" "2 -26 38 6"
+				"point" "3 -33 32 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "532"
+		side
+		{
+			"id" "498"
+			"plane" "(-19 42 8) (-19 42 6) (-26 38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 42 8"
+				"point" "1 -19 42 6"
+				"point" "2 -26 38 6"
+				"point" "3 -26 38 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "497"
+			"plane" "(-26 64 6) (-19 64 6) (-19 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -26 64 6"
+				"point" "1 -19 64 6"
+				"point" "2 -19 64 8"
+				"point" "3 -26 64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "496"
+			"plane" "(-19 64 6) (-19 42 6) (-19 42 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 64 6"
+				"point" "1 -19 42 6"
+				"point" "2 -19 42 8"
+				"point" "3 -19 64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "495"
+			"plane" "(-19 42 6) (-19 64 6) (-26 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 42 6"
+				"point" "1 -19 64 6"
+				"point" "2 -26 64 6"
+				"point" "3 -26 38 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "494"
+			"plane" "(-19 64 8) (-19 42 8) (-26 38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 64 8"
+				"point" "1 -19 42 8"
+				"point" "2 -26 38 8"
+				"point" "3 -26 64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "493"
+			"plane" "(-26 38 6) (-26 64 6) (-26 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -26 38 6"
+				"point" "1 -26 64 6"
+				"point" "2 -26 64 8"
+				"point" "3 -26 38 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "533"
+		side
+		{
+			"id" "504"
+			"plane" "(-13 44 6) (-13 44 8) (-7 45 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 44 6"
+				"point" "1 -13 44 8"
+				"point" "2 -7 45 8"
+				"point" "3 -7 45 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "503"
+			"plane" "(-7 64 8) (-13 64 8) (-13 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -7 64 8"
+				"point" "1 -13 64 8"
+				"point" "2 -13 64 6"
+				"point" "3 -7 64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "502"
+			"plane" "(-7 45 8) (-7 64 8) (-7 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -7 45 8"
+				"point" "1 -7 64 8"
+				"point" "2 -7 64 6"
+				"point" "3 -7 45 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "501"
+			"plane" "(-13 64 6) (-13 44 6) (-7 45 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 64 6"
+				"point" "1 -13 44 6"
+				"point" "2 -7 45 6"
+				"point" "3 -7 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "500"
+			"plane" "(-13 44 8) (-13 64 8) (-7 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 44 8"
+				"point" "1 -13 64 8"
+				"point" "2 -7 64 8"
+				"point" "3 -7 45 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "499"
+			"plane" "(-13 64 8) (-13 44 8) (-13 44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 64 8"
+				"point" "1 -13 44 8"
+				"point" "2 -13 44 6"
+				"point" "3 -13 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "534"
+		side
+		{
+			"id" "510"
+			"plane" "(-19 64 8) (-19 42 8) (-19 42 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 64 8"
+				"point" "1 -19 42 8"
+				"point" "2 -19 42 6"
+				"point" "3 -19 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "509"
+			"plane" "(-19 42 8) (-19 64 8) (-13 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 42 8"
+				"point" "1 -19 64 8"
+				"point" "2 -13 64 8"
+				"point" "3 -13 44 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "508"
+			"plane" "(-19 64 6) (-19 42 6) (-13 44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 64 6"
+				"point" "1 -19 42 6"
+				"point" "2 -13 44 6"
+				"point" "3 -13 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "507"
+			"plane" "(-13 44 8) (-13 64 8) (-13 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 44 8"
+				"point" "1 -13 64 8"
+				"point" "2 -13 64 6"
+				"point" "3 -13 44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "506"
+			"plane" "(-13 64 8) (-19 64 8) (-19 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -13 64 8"
+				"point" "1 -19 64 8"
+				"point" "2 -19 64 6"
+				"point" "3 -13 64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "505"
+			"plane" "(-19 42 6) (-19 42 8) (-13 44 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -19 42 6"
+				"point" "1 -19 42 8"
+				"point" "2 -13 44 8"
+				"point" "3 -13 44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "535"
+		side
+		{
+			"id" "516"
+			"plane" "(-33 32 6) (-38 26 6) (-38 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -33 32 6"
+				"point" "1 -38 26 6"
+				"point" "2 -38 26 8"
+				"point" "3 -33 32 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "515"
+			"plane" "(-64 26 8) (-64 26 6) (-64 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 26 8"
+				"point" "1 -64 26 6"
+				"point" "2 -64 64 6"
+				"point" "3 -64 64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "514"
+			"plane" "(-38 26 8) (-38 26 6) (-64 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -38 26 8"
+				"point" "1 -38 26 6"
+				"point" "2 -64 26 6"
+				"point" "3 -64 26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "513"
+			"plane" "(-64 64 6) (-64 26 6) (-38 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 6"
+				"point" "1 -64 26 6"
+				"point" "2 -38 26 6"
+				"point" "3 -33 32 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "512"
+			"plane" "(-33 32 8) (-38 26 8) (-64 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -33 32 8"
+				"point" "1 -38 26 8"
+				"point" "2 -64 26 8"
+				"point" "3 -64 64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "511"
+			"plane" "(-64 64 8) (-64 64 6) (-33 32 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 8"
+				"point" "1 -64 64 6"
+				"point" "2 -33 32 6"
+				"point" "3 -33 32 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "536"
+		side
+		{
+			"id" "522"
+			"plane" "(-64 26 6) (-38 26 6) (-38 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 26 6"
+				"point" "1 -38 26 6"
+				"point" "2 -38 26 8"
+				"point" "3 -64 26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "521"
+			"plane" "(-42 19 8) (-64 19 8) (-64 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 19 8"
+				"point" "1 -64 19 8"
+				"point" "2 -64 26 8"
+				"point" "3 -38 26 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "520"
+			"plane" "(-64 19 6) (-42 19 6) (-38 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 19 6"
+				"point" "1 -42 19 6"
+				"point" "2 -38 26 6"
+				"point" "3 -64 26 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "519"
+			"plane" "(-42 19 6) (-64 19 6) (-64 19 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 19 6"
+				"point" "1 -64 19 6"
+				"point" "2 -64 19 8"
+				"point" "3 -42 19 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "518"
+			"plane" "(-64 19 6) (-64 26 6) (-64 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 19 6"
+				"point" "1 -64 26 6"
+				"point" "2 -64 26 8"
+				"point" "3 -64 19 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "517"
+			"plane" "(-42 19 6) (-42 19 8) (-38 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 19 6"
+				"point" "1 -42 19 8"
+				"point" "2 -38 26 8"
+				"point" "3 -38 26 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "537"
+		side
+		{
+			"id" "528"
+			"plane" "(-42 19 8) (-42 19 6) (-44 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 19 8"
+				"point" "1 -42 19 6"
+				"point" "2 -44 13 6"
+				"point" "3 -44 13 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "527"
+			"plane" "(-64 19 8) (-64 13 8) (-64 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 19 8"
+				"point" "1 -64 13 8"
+				"point" "2 -64 13 6"
+				"point" "3 -64 19 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "526"
+			"plane" "(-64 13 8) (-44 13 8) (-44 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 13 8"
+				"point" "1 -44 13 8"
+				"point" "2 -44 13 6"
+				"point" "3 -64 13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "525"
+			"plane" "(-42 19 6) (-64 19 6) (-64 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 19 6"
+				"point" "1 -64 19 6"
+				"point" "2 -64 13 6"
+				"point" "3 -44 13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "524"
+			"plane" "(-64 19 8) (-42 19 8) (-44 13 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 19 8"
+				"point" "1 -42 19 8"
+				"point" "2 -44 13 8"
+				"point" "3 -64 13 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "523"
+			"plane" "(-42 19 8) (-64 19 8) (-64 19 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -42 19 8"
+				"point" "1 -64 19 8"
+				"point" "2 -64 19 6"
+				"point" "3 -42 19 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "538"
+		side
+		{
+			"id" "534"
+			"plane" "(-44 13 8) (-64 13 8) (-64 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -44 13 8"
+				"point" "1 -64 13 8"
+				"point" "2 -64 13 6"
+				"point" "3 -44 13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "533"
+			"plane" "(-64 13 8) (-44 13 8) (-45 7 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 13 8"
+				"point" "1 -44 13 8"
+				"point" "2 -45 7 8"
+				"point" "3 -64 7 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "532"
+			"plane" "(-44 13 6) (-64 13 6) (-64 7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -44 13 6"
+				"point" "1 -64 13 6"
+				"point" "2 -64 7 6"
+				"point" "3 -45 7 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "531"
+			"plane" "(-64 7 8) (-45 7 8) (-45 7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 7 8"
+				"point" "1 -45 7 8"
+				"point" "2 -45 7 6"
+				"point" "3 -64 7 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "530"
+			"plane" "(-64 13 8) (-64 7 8) (-64 7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 13 8"
+				"point" "1 -64 7 8"
+				"point" "2 -64 7 6"
+				"point" "3 -64 13 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "529"
+			"plane" "(-44 13 8) (-44 13 6) (-45 7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -44 13 8"
+				"point" "1 -44 13 6"
+				"point" "2 -45 7 6"
+				"point" "3 -45 7 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "13"
+		side
+		{
+			"id" "1"
+			"plane" "(-64 -64 6) (-64 -64 0) (-64 64 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -64 6"
+				"point" "1 -64 -64 0"
+				"point" "2 -64 64 0"
+				"point" "3 -64 64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "2"
+			"plane" "(64 64 6) (64 64 0) (64 -64 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 64 6"
+				"point" "1 64 64 0"
+				"point" "2 64 -64 0"
+				"point" "3 64 -64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "3"
+			"plane" "(64 -64 6) (64 -64 0) (-64 -64 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -64 6"
+				"point" "1 64 -64 0"
+				"point" "2 -64 -64 0"
+				"point" "3 -64 -64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "4"
+			"plane" "(-64 64 6) (-64 64 0) (64 64 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 6"
+				"point" "1 -64 64 0"
+				"point" "2 64 64 0"
+				"point" "3 64 64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "5"
+			"plane" "(-64 64 0) (-64 -64 0) (64 -64 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 64 0"
+				"point" "1 -64 -64 0"
+				"point" "2 64 -64 0"
+				"point" "3 64 64 0"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "6"
+			"plane" "(-64 -64 6) (-64 64 6) (64 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -64 -64 6"
+				"point" "1 -64 64 6"
+				"point" "2 64 64 6"
+				"point" "3 64 -64 6"
+			}
+			"material" "TOOLS/TOOLSBLACK_CHEAP"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "360"
+		side
+		{
+			"id" "204"
+			"plane" "(32 33 8) (38 26 8) (38 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 32 33 8"
+				"point" "1 38 26 8"
+				"point" "2 38 26 6"
+				"point" "3 32 33 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "203"
+			"plane" "(64 64 8) (64 64 6) (64 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 64 8"
+				"point" "1 64 64 6"
+				"point" "2 64 26 6"
+				"point" "3 64 26 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "202"
+			"plane" "(64 26 8) (64 26 6) (38 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 26 8"
+				"point" "1 64 26 6"
+				"point" "2 38 26 6"
+				"point" "3 38 26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "201"
+			"plane" "(32 33 6) (38 26 6) (64 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 32 33 6"
+				"point" "1 38 26 6"
+				"point" "2 64 26 6"
+				"point" "3 64 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "200"
+			"plane" "(64 64 8) (64 26 8) (38 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 64 8"
+				"point" "1 64 26 8"
+				"point" "2 38 26 8"
+				"point" "3 32 33 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "199"
+			"plane" "(32 33 8) (32 33 6) (64 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 32 33 8"
+				"point" "1 32 33 6"
+				"point" "2 64 64 6"
+				"point" "3 64 64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "361"
+		side
+		{
+			"id" "210"
+			"plane" "(38 26 6) (64 26 6) (64 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 38 26 6"
+				"point" "1 64 26 6"
+				"point" "2 64 26 8"
+				"point" "3 38 26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "209"
+			"plane" "(64 19 8) (42 19 8) (38 26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 19 8"
+				"point" "1 42 19 8"
+				"point" "2 38 26 8"
+				"point" "3 64 26 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "208"
+			"plane" "(42 19 6) (64 19 6) (64 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 19 6"
+				"point" "1 64 19 6"
+				"point" "2 64 26 6"
+				"point" "3 38 26 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "207"
+			"plane" "(64 19 6) (42 19 6) (42 19 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 19 6"
+				"point" "1 42 19 6"
+				"point" "2 42 19 8"
+				"point" "3 64 19 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "206"
+			"plane" "(64 26 6) (64 19 6) (64 19 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 26 6"
+				"point" "1 64 19 6"
+				"point" "2 64 19 8"
+				"point" "3 64 26 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "205"
+			"plane" "(42 19 8) (42 19 6) (38 26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 19 8"
+				"point" "1 42 19 6"
+				"point" "2 38 26 6"
+				"point" "3 38 26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "362"
+		side
+		{
+			"id" "216"
+			"plane" "(64 13 8) (44 13 8) (44 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 13 8"
+				"point" "1 44 13 8"
+				"point" "2 44 13 6"
+				"point" "3 64 13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "215"
+			"plane" "(44 13 8) (64 13 8) (64 7 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 44 13 8"
+				"point" "1 64 13 8"
+				"point" "2 64 7 8"
+				"point" "3 45 7 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "214"
+			"plane" "(64 13 6) (44 13 6) (45 7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 13 6"
+				"point" "1 44 13 6"
+				"point" "2 45 7 6"
+				"point" "3 64 7 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "213"
+			"plane" "(45 7 8) (64 7 8) (64 7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 45 7 8"
+				"point" "1 64 7 8"
+				"point" "2 64 7 6"
+				"point" "3 45 7 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "212"
+			"plane" "(64 7 8) (64 13 8) (64 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 7 8"
+				"point" "1 64 13 8"
+				"point" "2 64 13 6"
+				"point" "3 64 7 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "211"
+			"plane" "(44 13 6) (44 13 8) (45 7 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 44 13 6"
+				"point" "1 44 13 8"
+				"point" "2 45 7 8"
+				"point" "3 45 7 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "363"
+		side
+		{
+			"id" "222"
+			"plane" "(42 19 6) (42 19 8) (44 13 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 19 6"
+				"point" "1 42 19 8"
+				"point" "2 44 13 8"
+				"point" "3 44 13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "221"
+			"plane" "(64 13 8) (64 19 8) (64 19 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 13 8"
+				"point" "1 64 19 8"
+				"point" "2 64 19 6"
+				"point" "3 64 13 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "220"
+			"plane" "(44 13 8) (64 13 8) (64 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 44 13 8"
+				"point" "1 64 13 8"
+				"point" "2 64 13 6"
+				"point" "3 44 13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "219"
+			"plane" "(64 19 6) (42 19 6) (44 13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 19 6"
+				"point" "1 42 19 6"
+				"point" "2 44 13 6"
+				"point" "3 64 13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "218"
+			"plane" "(42 19 8) (64 19 8) (64 13 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 19 8"
+				"point" "1 64 19 8"
+				"point" "2 64 13 8"
+				"point" "3 44 13 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "217"
+			"plane" "(64 19 8) (42 19 8) (42 19 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 19 8"
+				"point" "1 42 19 8"
+				"point" "2 42 19 6"
+				"point" "3 64 19 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "358"
+		side
+		{
+			"id" "228"
+			"plane" "(64 64 8) (64 64 6) (32 33 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 64 8"
+				"point" "1 64 64 6"
+				"point" "2 32 33 6"
+				"point" "3 32 33 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "227"
+			"plane" "(32 33 8) (26 38 8) (26 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 32 33 8"
+				"point" "1 26 38 8"
+				"point" "2 26 64 8"
+				"point" "3 64 64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "226"
+			"plane" "(64 64 6) (26 64 6) (26 38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 64 6"
+				"point" "1 26 64 6"
+				"point" "2 26 38 6"
+				"point" "3 32 33 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "225"
+			"plane" "(26 38 8) (26 38 6) (26 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 26 38 8"
+				"point" "1 26 38 6"
+				"point" "2 26 64 6"
+				"point" "3 26 64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "224"
+			"plane" "(26 64 8) (26 64 6) (64 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 26 64 8"
+				"point" "1 26 64 6"
+				"point" "2 64 64 6"
+				"point" "3 64 64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "223"
+			"plane" "(32 33 6) (26 38 6) (26 38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 32 33 6"
+				"point" "1 26 38 6"
+				"point" "2 26 38 8"
+				"point" "3 32 33 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "359"
+		side
+		{
+			"id" "234"
+			"plane" "(19 42 6) (19 42 8) (26 38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 42 6"
+				"point" "1 19 42 8"
+				"point" "2 26 38 8"
+				"point" "3 26 38 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "233"
+			"plane" "(19 64 6) (26 64 6) (26 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 64 6"
+				"point" "1 26 64 6"
+				"point" "2 26 64 8"
+				"point" "3 19 64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "232"
+			"plane" "(19 42 6) (19 64 6) (19 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 42 6"
+				"point" "1 19 64 6"
+				"point" "2 19 64 8"
+				"point" "3 19 42 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "231"
+			"plane" "(19 64 6) (19 42 6) (26 38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 64 6"
+				"point" "1 19 42 6"
+				"point" "2 26 38 6"
+				"point" "3 26 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "230"
+			"plane" "(19 42 8) (19 64 8) (26 64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 42 8"
+				"point" "1 19 64 8"
+				"point" "2 26 64 8"
+				"point" "3 26 38 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "229"
+			"plane" "(26 64 6) (26 38 6) (26 38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 26 64 6"
+				"point" "1 26 38 6"
+				"point" "2 26 38 8"
+				"point" "3 26 64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "357"
+		side
+		{
+			"id" "240"
+			"plane" "(19 42 8) (19 64 8) (19 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 42 8"
+				"point" "1 19 64 8"
+				"point" "2 19 64 6"
+				"point" "3 19 42 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "239"
+			"plane" "(19 64 8) (19 42 8) (13 44 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 64 8"
+				"point" "1 19 42 8"
+				"point" "2 13 44 8"
+				"point" "3 13 64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "238"
+			"plane" "(19 42 6) (19 64 6) (13 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 42 6"
+				"point" "1 19 64 6"
+				"point" "2 13 64 6"
+				"point" "3 13 44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "237"
+			"plane" "(13 64 8) (13 44 8) (13 44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 64 8"
+				"point" "1 13 44 8"
+				"point" "2 13 44 6"
+				"point" "3 13 64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "236"
+			"plane" "(19 64 8) (13 64 8) (13 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 64 8"
+				"point" "1 13 64 8"
+				"point" "2 13 64 6"
+				"point" "3 19 64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "235"
+			"plane" "(19 42 8) (19 42 6) (13 44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 42 8"
+				"point" "1 19 42 6"
+				"point" "2 13 44 6"
+				"point" "3 13 44 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "356"
+		side
+		{
+			"id" "246"
+			"plane" "(13 44 8) (13 44 6) (7 45 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 44 8"
+				"point" "1 13 44 6"
+				"point" "2 7 45 6"
+				"point" "3 7 45 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "245"
+			"plane" "(13 64 8) (7 64 8) (7 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 64 8"
+				"point" "1 7 64 8"
+				"point" "2 7 64 6"
+				"point" "3 13 64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "244"
+			"plane" "(7 64 8) (7 45 8) (7 45 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 7 64 8"
+				"point" "1 7 45 8"
+				"point" "2 7 45 6"
+				"point" "3 7 64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "243"
+			"plane" "(13 44 6) (13 64 6) (7 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 44 6"
+				"point" "1 13 64 6"
+				"point" "2 7 64 6"
+				"point" "3 7 45 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "242"
+			"plane" "(13 64 8) (13 44 8) (7 45 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 64 8"
+				"point" "1 13 44 8"
+				"point" "2 7 45 8"
+				"point" "3 7 64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "241"
+			"plane" "(13 44 8) (13 64 8) (13 64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 44 8"
+				"point" "1 13 64 8"
+				"point" "2 13 64 6"
+				"point" "3 13 44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "468"
+		side
+		{
+			"id" "300"
+			"plane" "(33 -32 8) (33 -32 6) (64 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 33 -32 8"
+				"point" "1 33 -32 6"
+				"point" "2 64 -64 6"
+				"point" "3 64 -64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "299"
+			"plane" "(64 -64 8) (26 -64 8) (26 -38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -64 8"
+				"point" "1 26 -64 8"
+				"point" "2 26 -38 8"
+				"point" "3 33 -32 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "298"
+			"plane" "(33 -32 6) (26 -38 6) (26 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 33 -32 6"
+				"point" "1 26 -38 6"
+				"point" "2 26 -64 6"
+				"point" "3 64 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "297"
+			"plane" "(26 -64 8) (26 -64 6) (26 -38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 26 -64 8"
+				"point" "1 26 -64 6"
+				"point" "2 26 -38 6"
+				"point" "3 26 -38 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "296"
+			"plane" "(64 -64 8) (64 -64 6) (26 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -64 8"
+				"point" "1 64 -64 6"
+				"point" "2 26 -64 6"
+				"point" "3 26 -64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "295"
+			"plane" "(33 -32 8) (26 -38 8) (26 -38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 33 -32 8"
+				"point" "1 26 -38 8"
+				"point" "2 26 -38 6"
+				"point" "3 33 -32 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "469"
+		side
+		{
+			"id" "306"
+			"plane" "(19 -42 8) (19 -42 6) (26 -38 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -42 8"
+				"point" "1 19 -42 6"
+				"point" "2 26 -38 6"
+				"point" "3 26 -38 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "305"
+			"plane" "(26 -64 6) (19 -64 6) (19 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 26 -64 6"
+				"point" "1 19 -64 6"
+				"point" "2 19 -64 8"
+				"point" "3 26 -64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "304"
+			"plane" "(19 -64 6) (19 -42 6) (19 -42 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -64 6"
+				"point" "1 19 -42 6"
+				"point" "2 19 -42 8"
+				"point" "3 19 -64 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "303"
+			"plane" "(19 -42 6) (19 -64 6) (26 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -42 6"
+				"point" "1 19 -64 6"
+				"point" "2 26 -64 6"
+				"point" "3 26 -38 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "302"
+			"plane" "(19 -64 8) (19 -42 8) (26 -38 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -64 8"
+				"point" "1 19 -42 8"
+				"point" "2 26 -38 8"
+				"point" "3 26 -64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "301"
+			"plane" "(26 -38 6) (26 -64 6) (26 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 26 -38 6"
+				"point" "1 26 -64 6"
+				"point" "2 26 -64 8"
+				"point" "3 26 -38 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "470"
+		side
+		{
+			"id" "312"
+			"plane" "(13 -44 6) (13 -44 8) (7 -45 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 -44 6"
+				"point" "1 13 -44 8"
+				"point" "2 7 -45 8"
+				"point" "3 7 -45 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "311"
+			"plane" "(7 -64 8) (13 -64 8) (13 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 7 -64 8"
+				"point" "1 13 -64 8"
+				"point" "2 13 -64 6"
+				"point" "3 7 -64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "310"
+			"plane" "(7 -45 8) (7 -64 8) (7 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 7 -45 8"
+				"point" "1 7 -64 8"
+				"point" "2 7 -64 6"
+				"point" "3 7 -45 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "309"
+			"plane" "(13 -64 6) (13 -44 6) (7 -45 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 -64 6"
+				"point" "1 13 -44 6"
+				"point" "2 7 -45 6"
+				"point" "3 7 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "308"
+			"plane" "(13 -44 8) (13 -64 8) (7 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 -44 8"
+				"point" "1 13 -64 8"
+				"point" "2 7 -64 8"
+				"point" "3 7 -45 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "307"
+			"plane" "(13 -64 8) (13 -44 8) (13 -44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 -64 8"
+				"point" "1 13 -44 8"
+				"point" "2 13 -44 6"
+				"point" "3 13 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "471"
+		side
+		{
+			"id" "318"
+			"plane" "(19 -64 8) (19 -42 8) (19 -42 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -64 8"
+				"point" "1 19 -42 8"
+				"point" "2 19 -42 6"
+				"point" "3 19 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "317"
+			"plane" "(19 -42 8) (19 -64 8) (13 -64 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -42 8"
+				"point" "1 19 -64 8"
+				"point" "2 13 -64 8"
+				"point" "3 13 -44 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "316"
+			"plane" "(19 -64 6) (19 -42 6) (13 -44 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -64 6"
+				"point" "1 19 -42 6"
+				"point" "2 13 -44 6"
+				"point" "3 13 -64 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "315"
+			"plane" "(13 -44 8) (13 -64 8) (13 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 -44 8"
+				"point" "1 13 -64 8"
+				"point" "2 13 -64 6"
+				"point" "3 13 -44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "314"
+			"plane" "(13 -64 8) (19 -64 8) (19 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 13 -64 8"
+				"point" "1 19 -64 8"
+				"point" "2 19 -64 6"
+				"point" "3 13 -64 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "313"
+			"plane" "(19 -42 6) (19 -42 8) (13 -44 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 19 -42 6"
+				"point" "1 19 -42 8"
+				"point" "2 13 -44 8"
+				"point" "3 13 -44 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "472"
+		side
+		{
+			"id" "324"
+			"plane" "(33 -32 6) (38 -26 6) (38 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 33 -32 6"
+				"point" "1 38 -26 6"
+				"point" "2 38 -26 8"
+				"point" "3 33 -32 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "323"
+			"plane" "(64 -26 8) (64 -26 6) (64 -64 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -26 8"
+				"point" "1 64 -26 6"
+				"point" "2 64 -64 6"
+				"point" "3 64 -64 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "322"
+			"plane" "(38 -26 8) (38 -26 6) (64 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 38 -26 8"
+				"point" "1 38 -26 6"
+				"point" "2 64 -26 6"
+				"point" "3 64 -26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "321"
+			"plane" "(64 -64 6) (64 -26 6) (38 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -64 6"
+				"point" "1 64 -26 6"
+				"point" "2 38 -26 6"
+				"point" "3 33 -32 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "320"
+			"plane" "(33 -32 8) (38 -26 8) (64 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 33 -32 8"
+				"point" "1 38 -26 8"
+				"point" "2 64 -26 8"
+				"point" "3 64 -64 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "319"
+			"plane" "(64 -64 8) (64 -64 6) (33 -32 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -64 8"
+				"point" "1 64 -64 6"
+				"point" "2 33 -32 6"
+				"point" "3 33 -32 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "473"
+		side
+		{
+			"id" "330"
+			"plane" "(64 -26 6) (38 -26 6) (38 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -26 6"
+				"point" "1 38 -26 6"
+				"point" "2 38 -26 8"
+				"point" "3 64 -26 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "329"
+			"plane" "(42 -19 8) (64 -19 8) (64 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 -19 8"
+				"point" "1 64 -19 8"
+				"point" "2 64 -26 8"
+				"point" "3 38 -26 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "328"
+			"plane" "(64 -19 6) (42 -19 6) (38 -26 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -19 6"
+				"point" "1 42 -19 6"
+				"point" "2 38 -26 6"
+				"point" "3 64 -26 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "327"
+			"plane" "(42 -19 6) (64 -19 6) (64 -19 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 -19 6"
+				"point" "1 64 -19 6"
+				"point" "2 64 -19 8"
+				"point" "3 42 -19 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "326"
+			"plane" "(64 -19 6) (64 -26 6) (64 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -19 6"
+				"point" "1 64 -26 6"
+				"point" "2 64 -26 8"
+				"point" "3 64 -19 8"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "325"
+			"plane" "(42 -19 6) (42 -19 8) (38 -26 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 -19 6"
+				"point" "1 42 -19 8"
+				"point" "2 38 -26 8"
+				"point" "3 38 -26 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "474"
+		side
+		{
+			"id" "336"
+			"plane" "(42 -19 8) (42 -19 6) (44 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 -19 8"
+				"point" "1 42 -19 6"
+				"point" "2 44 -13 6"
+				"point" "3 44 -13 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "335"
+			"plane" "(64 -19 8) (64 -13 8) (64 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -19 8"
+				"point" "1 64 -13 8"
+				"point" "2 64 -13 6"
+				"point" "3 64 -19 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "334"
+			"plane" "(64 -13 8) (44 -13 8) (44 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -13 8"
+				"point" "1 44 -13 8"
+				"point" "2 44 -13 6"
+				"point" "3 64 -13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 0 1 -46] 0.25"
+			"vaxis" "[1 0 0 0] 0.25"
+			"rotation" "90"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "333"
+			"plane" "(42 -19 6) (64 -19 6) (64 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 -19 6"
+				"point" "1 64 -19 6"
+				"point" "2 64 -13 6"
+				"point" "3 44 -13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "332"
+			"plane" "(64 -19 8) (42 -19 8) (44 -13 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -19 8"
+				"point" "1 42 -19 8"
+				"point" "2 44 -13 8"
+				"point" "3 64 -13 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "331"
+			"plane" "(42 -19 8) (64 -19 8) (64 -19 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 42 -19 8"
+				"point" "1 64 -19 8"
+				"point" "2 64 -19 6"
+				"point" "3 42 -19 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "475"
+		side
+		{
+			"id" "342"
+			"plane" "(44 -13 8) (64 -13 8) (64 -13 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 44 -13 8"
+				"point" "1 64 -13 8"
+				"point" "2 64 -13 6"
+				"point" "3 44 -13 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "341"
+			"plane" "(64 -13 8) (44 -13 8) (45 -7 8)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -13 8"
+				"point" "1 44 -13 8"
+				"point" "2 45 -7 8"
+				"point" "3 64 -7 8"
+			}
+			"material" "TILE/WHITE_FLOOR_TILE004D"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "340"
+			"plane" "(44 -13 6) (64 -13 6) (64 -7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 44 -13 6"
+				"point" "1 64 -13 6"
+				"point" "2 64 -7 6"
+				"point" "3 45 -7 6"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[-1 0 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "339"
+			"plane" "(64 -7 8) (45 -7 8) (45 -7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -7 8"
+				"point" "1 45 -7 8"
+				"point" "2 45 -7 6"
+				"point" "3 64 -7 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "338"
+			"plane" "(64 -13 8) (64 -7 8) (64 -7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 64 -13 8"
+				"point" "1 64 -7 8"
+				"point" "2 64 -7 6"
+				"point" "3 64 -13 6"
+			}
+			"material" "PLASTIC/PLASTICWALL004A"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "337"
+			"plane" "(44 -13 8) (44 -13 6) (45 -7 6)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 44 -13 8"
+				"point" "1 44 -13 6"
+				"point" "2 45 -7 6"
+				"point" "3 45 -7 8"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 0] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 180 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4000]"
+	}
+}
+entity
+{
+	"id" "325"
+	"classname" "func_instance"
+	"angles" "-0 0 0"
+	"file" "p2ce-instances/mechanics/floor_button/button_light.vmf"
+	"fixup_style" "0"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "304"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 -0 1"
+	"BasisOrigin" "40 40 8"
+	"BasisU" "1 0 0"
+	"BasisV" "-0 1 0"
+	"endu" "1"
+	"endv" "0"
+	"fademindist" "-1"
+	"material" "decals/decalstain010a"
+	"sides" "215 218 209 200 227 230 239 242 202"
+	"startu" "0"
+	"startv" "1"
+	"tint" "255 255 255 255"
+	"uv0" "-32 -32 0"
+	"uv1" "-32 32 0"
+	"uv2" "32 32 0"
+	"uv3" "32 -32 0"
+	"origin" "40 40 8"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "180"
+	"classname" "info_overlay"
+	"angles" "90 0 0"
+	"BasisNormal" "0 -1 0"
+	"BasisOrigin" "0 -64 8"
+	"BasisU" "-4.37114e-08 0 -1"
+	"BasisV" "1 0 -4.37114e-08"
+	"endu" "1"
+	"endv" "0"
+	"fademindist" "-1"
+	"material" "overlays/tile_crack_stain001a"
+	"sides" "3 314 311 305 296 437 428 425 416"
+	"startu" "0"
+	"startv" "1"
+	"tint" "255 255 255 255"
+	"uv0" "-64 -128 0"
+	"uv1" "-64 128 0"
+	"uv2" "64 128 0"
+	"uv3" "64 -128 0"
+	"origin" "0 -64 8"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
+	}
+}
+entity
+{
+	"id" "220"
+	"classname" "info_overlay"
+	"angles" "90 270 0"
+	"BasisNormal" "-1 4.37114e-08 0"
+	"BasisOrigin" "-64 0 8"
+	"BasisU" "1.91069e-15 4.37114e-08 -1"
+	"BasisV" "-4.37114e-08 -1 -4.37114e-08"
+	"endu" "1"
+	"endv" "0"
+	"fademindist" "-1"
+	"material" "overlays/tile_crack_stain001a"
+	"sides" "1 413 395 398 404 530 527 515 518"
+	"startu" "0"
+	"startv" "1"
+	"tint" "255 255 255 255"
+	"uv0" "-64 -128 0"
+	"uv1" "-64 128 0"
+	"uv2" "64 128 0"
+	"uv3" "64 -128 0"
+	"origin" "-64 0 8"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
+	}
+}
+entity
+{
+	"id" "245"
+	"classname" "info_overlay"
+	"angles" "90 180 0"
+	"BasisNormal" "8.74228e-08 1 0"
+	"BasisOrigin" "0 64 8"
+	"BasisU" "4.37114e-08 -3.82137e-15 -1"
+	"BasisV" "-1 8.74228e-08 -4.37114e-08"
+	"endu" "1"
+	"endv" "0"
+	"fademindist" "-1"
+	"material" "overlays/tile_crack_stain001a"
+	"sides" "236 245 224 233 4 503 497 506 488"
+	"startu" "0"
+	"startv" "1"
+	"tint" "255 255 255 255"
+	"uv0" "-64 -128 0"
+	"uv1" "-64 128 0"
+	"uv2" "64 128 0"
+	"uv3" "64 -128 0"
+	"origin" "0 64 8"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
+	}
+}
+entity
+{
+	"id" "270"
+	"classname" "info_overlay"
+	"angles" "90 90 0"
+	"BasisNormal" "1 -1.31134e-07 0"
+	"BasisOrigin" "64 0 8"
+	"BasisU" "-5.73206e-15 -4.37114e-08 -1"
+	"BasisV" "1.31134e-07 1 -4.37114e-08"
+	"endu" "1"
+	"endv" "0"
+	"fademindist" "-1"
+	"material" "overlays/tile_crack_stain001a"
+	"sides" "2 212 206 203 221 338 335 326 323"
+	"startu" "0"
+	"startv" "1"
+	"tint" "255 255 255 255"
+	"uv0" "-64 -128 0"
+	"uv1" "-64 128 0"
+	"uv2" "64 128 0"
+	"uv3" "64 -128 0"
+	"origin" "64 0 8"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

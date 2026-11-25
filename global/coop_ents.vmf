@@ -1,0 +1,178 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10974"
+	"mapversion" "4"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "8"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(-5.89739 -37.5638 97.0577)"
+			"angle" "[63.6 92 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(-0.590416 -10.5148 0)"
+			"zoom" "6.65583"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(0 -5.06056 23.7253)"
+			"zoom" "6.65583"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(0 0 0)"
+			"zoom" "0.25"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "4"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "2"
+	"classname" "env_global"
+	"angles" "0 0 0"
+	"counter" "0"
+	"globalstate" "no_pinging_blue"
+	"initialstate" "0"
+	"spawnflags" "0"
+	"targetname" "@global_no_pinging_blue"
+	"origin" "8 -8 8"
+	editor
+	{
+		"color" "200 0 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "21"
+	"classname" "env_global"
+	"angles" "0 0 0"
+	"counter" "0"
+	"globalstate" "no_pinging_orange"
+	"initialstate" "0"
+	"spawnflags" "0"
+	"targetname" "@global_no_pinging_orange"
+	"origin" "8 8 8"
+	editor
+	{
+		"color" "200 0 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "29"
+	"classname" "env_global"
+	"angles" "0 0 0"
+	"counter" "0"
+	"globalstate" "no_taunting_orange"
+	"initialstate" "0"
+	"spawnflags" "0"
+	"targetname" "@global_no_taunting_orange"
+	"origin" "-8 8 8"
+	editor
+	{
+		"color" "200 0 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "37"
+	"classname" "env_global"
+	"angles" "0 0 0"
+	"counter" "0"
+	"globalstate" "no_taunting_blue"
+	"initialstate" "0"
+	"spawnflags" "0"
+	"targetname" "@global_no_taunting_blue"
+	"origin" "-8 -8 8"
+	editor
+	{
+		"color" "200 0 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "61"
+	"classname" "logic_script"
+	"angles" "0 0 0"
+	"targetname" "@script_mp_coop_lobby"
+	"vscript_init_code" "CheckForNewTaunts()"
+	"vscripts" "debug_scripts/mp_coop_lobby.nut"
+	"origin" "-24 8 8"
+	editor
+	{
+		"color" "200 200 200"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 2000]"
+	}
+}
+entity
+{
+	"id" "81"
+	"classname" "logic_script"
+	"angles" "0 0 0"
+	"targetname" "script_return_hub"
+	"vscript_init_code" "MapPostLoaded()"
+	"vscripts" "debug_scripts/mp_coop_transition_list.nut"
+	"origin" "-24 -8 8"
+	editor
+	{
+		"color" "200 200 200"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 2000]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

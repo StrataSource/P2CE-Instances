@@ -1,0 +1,147 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10985"
+	"mapversion" "3"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "8"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(-44.398 -16.5006 35.3538)"
+			"angle" "[17.9999 21.2075 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(109.195 7.45323 0)"
+			"zoom" "5.54653"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(0 -5427.37 46.0768)"
+			"zoom" "3.85175"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(99.8853 0 23.575)"
+			"zoom" "5.54653"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "3"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "2"
+	"classname" "env_sun"
+	"angles" "-60 206 0"
+	"disablereceiveshadows" "0"
+	"glowdistancescale" "0.99"
+	"hdrcolorscale" "1"
+	"material" "sprites/light_glow02_add_noz"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"overlaycolor" "0 0 0"
+	"overlaymaterial" "sprites/light_glow02_add_noz"
+	"overlaysize" "3"
+	"pitch" "-10"
+	"renderamt" "255"
+	"rendercolor" "26 33 44"
+	"renderfx" "0"
+	"rendermode" "0"
+	"size" "2"
+	"use_angles" "1"
+	"viewhideflags" "0"
+	"origin" "16 0 8"
+	editor
+	{
+		"color" "200 0 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "5"
+	"classname" "env_cascade_light"
+	"angles" "0 0 0"
+	"color" "255 255 255 1"
+	"maxshadowdistance" "1500"
+	"startdisabled" "0"
+	"uselightenvangles" "1"
+	"origin" "0 0 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 2000]"
+	}
+}
+entity
+{
+	"id" "8"
+	"classname" "light_environment"
+	"_ambient" "42 43 46 20"
+	"_ambienthdr" "-1 -1 -1 1"
+	"_ambientscalehdr" "1"
+	"_castentityshadow" "1"
+	"_light" "162 164 198 70"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_nocubemapsprite" "1"
+	"_shadoworiginoffset" "0 0 0"
+	"angles" "-60 206 0"
+	"fadetickinterval" "0.1"
+	"pitch" "-60"
+	"spawnflags" "0"
+	"style" "0"
+	"sunspreadangle" "8"
+	"origin" "0 16 8"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 2000]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

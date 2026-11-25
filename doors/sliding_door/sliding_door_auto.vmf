@@ -1,0 +1,432 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10974"
+	"mapversion" "9"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "8"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(68.4882 -3.46671 54.4514)"
+			"angle" "[6.39993 170.399 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(4.86431 0.870121 65536)"
+			"zoom" "13.8015"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65536 4.47602 44.092)"
+			"zoom" "3.85176"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(684.591 0 137.912)"
+			"zoom" "1.07495"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "9"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "433"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "enable"
+	connections
+	{
+		"OnTrigger" "door_triggerEnable0-1"
+	}
+	"origin" "8 -24 24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "461"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "disable"
+	connections
+	{
+		"OnTrigger" "door_triggerDisable0-1"
+	}
+	"origin" "8 -8 24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "471"
+	"classname" "func_instance_parms"
+	"parm1" "$start_disabled boolean 0"
+	"origin" "8 -8 40"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "521"
+	"classname" "func_instance"
+	"angles" "-0 0 0"
+	"file" "p2ce-instances/doors/sliding_door/sliding_door.vmf"
+	"fixup_style" "0"
+	"targetname" "door"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "326"
+	"classname" "func_instance_io_proxy"
+	"targetname" "proxy"
+	connections
+	{
+		"OnProxyRelay" "enableTrigger0-1"
+		"OnProxyRelay" "disableTrigger0-1"
+	}
+	"origin" "8 -24 40"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "347"
+	"classname" "trigger_multiple"
+	"collisiongroup" "0"
+	"origin" "0 0 64"
+	"solid" "6"
+	"spawnflags" "4107"
+	"StartDisabled" "$start_disabled"
+	"targetname" "door_trigger"
+	"wait" "1"
+	connections
+	{
+		"OnStartTouchAll" "doorinstance:open;Trigger0-1"
+		"OnEndTouchAll" "doorinstance:close;Trigger0-1"
+	}
+	solid
+	{
+		"id" "337"
+		side
+		{
+			"id" "48"
+			"plane" "(0 64 128) (0 -64 128) (-128 -128 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 64 128"
+				"point" "1 0 -64 128"
+				"point" "2 -128 -128 128"
+				"point" "3 -128 128 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "47"
+			"plane" "(0 -64 0) (0 64 0) (-128 128 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 -64 0"
+				"point" "1 0 64 0"
+				"point" "2 -128 128 0"
+				"point" "3 -128 -128 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "46"
+			"plane" "(-128 -128 128) (-128 -128 0) (-128 128 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -128 -128 128"
+				"point" "1 -128 -128 0"
+				"point" "2 -128 128 0"
+				"point" "3 -128 128 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "45"
+			"plane" "(0 -64 0) (0 -64 128) (0 64 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 -64 0"
+				"point" "1 0 -64 128"
+				"point" "2 0 64 128"
+				"point" "3 0 64 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "44"
+			"plane" "(-128 128 128) (-128 128 0) (0 64 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -128 128 128"
+				"point" "1 -128 128 0"
+				"point" "2 0 64 0"
+				"point" "3 0 64 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "43"
+			"plane" "(-128 -128 0) (-128 -128 128) (0 -64 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -128 -128 0"
+				"point" "1 -128 -128 128"
+				"point" "2 0 -64 128"
+				"point" "3 0 -64 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "343"
+		side
+		{
+			"id" "54"
+			"plane" "(128 128 0) (128 128 128) (0 64 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 128 128 0"
+				"point" "1 128 128 128"
+				"point" "2 0 64 128"
+				"point" "3 0 64 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53"
+			"plane" "(128 -128 128) (128 -128 0) (7.62939e-06 -64 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 128 -128 128"
+				"point" "1 128 -128 0"
+				"point" "2 7.62939e-06 -64 0"
+				"point" "3 7.62939e-06 -64 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "52"
+			"plane" "(0 64 0) (0 64 128) (7.62939e-06 -64 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 64 0"
+				"point" "1 0 64 128"
+				"point" "2 7.62939e-06 -64 128"
+				"point" "3 7.62939e-06 -64 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "51"
+			"plane" "(128 128 128) (128 128 0) (128 -128 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 128 128 128"
+				"point" "1 128 128 0"
+				"point" "2 128 -128 0"
+				"point" "3 128 -128 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "50"
+			"plane" "(0 64 0) (7.62939e-06 -64 0) (128 -128 0)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 64 0"
+				"point" "1 7.62939e-06 -64 0"
+				"point" "2 128 -128 0"
+				"point" "3 128 128 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "49"
+			"plane" "(7.62939e-06 -64 128) (0 64 128) (128 128 128)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 7.62939e-06 -64 128"
+				"point" "1 0 64 128"
+				"point" "2 128 128 128"
+				"point" "3 128 -128 128"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 5000]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

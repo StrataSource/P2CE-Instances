@@ -1,0 +1,514 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10812"
+	"mapversion" "11"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "2"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(-19.8813 -39.4182 -21.623)"
+			"angle" "[79.2 86.4067 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(1203.86 -691.483 65152)"
+			"zoom" "6.65584"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65792 -2644.89 2779.13)"
+			"zoom" "0.518399"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(1153.47 -66304 -361.382)"
+			"zoom" "9.58441"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "11"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "905"
+	"classname" "ambient_generic"
+	"angles" "0 0 0"
+	"cspinup" "0"
+	"fadeinsecs" "0"
+	"fadeoutsecs" "0"
+	"haddons_enabled" "-1"
+	"haddons_infrange" "-1"
+	"haddons_mode" "-1"
+	"health" "10"
+	"lfomodpitch" "0"
+	"lfomodvol" "0"
+	"lforate" "0"
+	"lfotype" "0"
+	"message" "UndergroundCube.ImpactHard"
+	"pitch" "100"
+	"pitchstart" "100"
+	"preset" "0"
+	"radius" "1250"
+	"soundflags" "0"
+	"spawnflags" "48"
+	"spindown" "0"
+	"spinup" "0"
+	"targetname" "fake_cube_sfx"
+	"volstart" "0"
+	"origin" "0 0 -94"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_underground/underground_boxdropper_cage.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 -96"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "21"
+	"classname" "prop_dynamic"
+	"AllowSilentDissolve" "1"
+	"angles" "0 0 0"
+	"animateeveryframe" "1"
+	"body" "0"
+	"collisiongroup" "0"
+	"disablebonefollowers" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"effects" "0"
+	"explodedamage" "0"
+	"explodemagnitude" "0"
+	"exploderadius" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"glowcolor" "255 255 255"
+	"glowdist" "1024"
+	"glowenabled" "0"
+	"glowstyle" "0"
+	"health" "0"
+	"holdanimation" "1"
+	"maxanimtime" "10"
+	"minanimtime" "5"
+	"minhealthdmg" "0"
+	"model" "models/props_underground/underground_boxdropper.mdl"
+	"performancemode" "0"
+	"physdamagescale" "1.0"
+	"pressuredelay" "0"
+	"randomanimation" "0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"setbodygroup" "0"
+	"shadowdepthnocache" "0"
+	"skin" "0"
+	"solid" "6"
+	"spawnflags" "0"
+	"startdisabled" "0"
+	"suppressanimsounds" "0"
+	"targetname" "dropper"
+	"texframeindex" "0"
+	"viewhideflags" "0"
+	"origin" "0 0 -96"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "40"
+	"classname" "prop_weighted_cube"
+	"allowfunnel" "1"
+	"AllowSilentDissolve" "1"
+	"angles" "0 0 0"
+	"body" "0"
+	"collisiongroup" "0"
+	"comp_custom_model_type" "0"
+	"CubeBehavior" "0"
+	"CubeShape" "0"
+	"cubetype" "0"
+	"damagetoenablemotion" "0"
+	"damagetype" "0"
+	"disablereceiveshadows" "0"
+	"explodedamage" "0"
+	"explodemagnitude" "0"
+	"exploderadius" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"forcetoenablemotion" "0"
+	"glowcolor" "255 255 255"
+	"glowdist" "1024"
+	"glowenabled" "0"
+	"glowstyle" "0"
+	"health" "0"
+	"inertiascale" "1.0"
+	"massscale" "0"
+	"minhealthdmg" "0"
+	"model" "models/props/cubes/antique_cube.mdl"
+	"newskins" "2"
+	"nodamageforces" "0"
+	"paintpower" "4"
+	"performancemode" "0"
+	"physdamagescale" "0.1"
+	"pressuredelay" "0"
+	"reflectfiltercolor" "255 0 0 255"
+	"reflectmodifycolor" "255 0 0 255"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"shadowcastdist" "0"
+	"skintype" "0"
+	"solid" "6"
+	"spawnflags" "256"
+	"targetname" "antique_cube"
+	"texframeindex" "0"
+	"uselaserfilter" "0"
+	"uselasermodifier" "0"
+	"viewhideflags" "0"
+	"origin" "-8 0 -82"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "102"
+	"classname" "point_template"
+	"angles" "0 0 0"
+	"spawnflags" "2"
+	"targetname" "cube_template"
+	"template01" "antique_cube"
+	"origin" "-8 0 -82"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "254"
+	"classname" "trigger_multiple"
+	"collisiongroup" "0"
+	"filtername" "cube_filter"
+	"origin" "0 0 -92"
+	"solid" "6"
+	"spawnflags" "4104"
+	"StartDisabled" "0"
+	"targetname" "dropper_trigger"
+	"wait" "1"
+	connections
+	{
+		"OnEndTouchAll" "dropperSetAnimationclose0.5-1"
+		"OnEndTouchAll" "!activatorAddOutputOnUser1 !self:Dissolve::0:10-1"
+		"OnEndTouchAll" "fake_cube_sfxPlaySound2.5-1"
+		"OnEndTouchAll" "respawnEnable1.2-1"
+	}
+	solid
+	{
+		"id" "252"
+		side
+		{
+			"id" "1"
+			"plane" "(-48 48 -80) (48 48 -80) (48 -48 -80)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -48 48 -80"
+				"point" "1 48 48 -80"
+				"point" "2 48 -48 -80"
+				"point" "3 -48 -48 -80"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "2"
+			"plane" "(-48 -48 -104) (48 -48 -104) (48 48 -104)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -48 -48 -104"
+				"point" "1 48 -48 -104"
+				"point" "2 48 48 -104"
+				"point" "3 -48 48 -104"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "3"
+			"plane" "(-48 48 -80) (-48 -48 -80) (-48 -48 -104)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 -48 48 -80"
+				"point" "1 -48 -48 -80"
+				"point" "2 -48 -48 -104"
+				"point" "3 -48 48 -104"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "4"
+			"plane" "(48 48 -104) (48 -48 -104) (48 -48 -80)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 48 48 -104"
+				"point" "1 48 -48 -104"
+				"point" "2 48 -48 -80"
+				"point" "3 48 48 -80"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "5"
+			"plane" "(48 48 -80) (-48 48 -80) (-48 48 -104)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 48 48 -80"
+				"point" "1 -48 48 -80"
+				"point" "2 -48 48 -104"
+				"point" "3 48 48 -104"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "6"
+			"plane" "(48 -48 -104) (-48 -48 -104) (-48 -48 -80)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 48 -48 -104"
+				"point" "1 -48 -48 -104"
+				"point" "2 -48 -48 -80"
+				"point" "3 48 -48 -80"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
+	}
+}
+entity
+{
+	"id" "329"
+	"classname" "comp_adv_output"
+	"ctrl_type" "0"
+	"ctrl_value" "$auto_respawn"
+	"delay" "0.0"
+	"delay2" "0.0"
+	"inp_name" "Trigger"
+	"out_ent" "antique_cube"
+	"out_name" "OnFizzled"
+	"params_fmt" "{1}"
+	"params_mode1" "legacy"
+	"params_mode2" "legacy"
+	"params_mode3" "legacy"
+	"params_mode4" "legacy"
+	"params_mode5" "legacy"
+	"target_local" "respawn"
+	"times" "-1"
+	"origin" "-40 -24 -72"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4500]"
+	}
+}
+entity
+{
+	"id" "332"
+	"classname" "logic_relay"
+	"angles" "0 0 0"
+	"spawnflags" "0"
+	"startdisabled" "0"
+	"targetname" "respawn"
+	connections
+	{
+		"OnTrigger" "antique_cubeFireUser10-1"
+		"OnTrigger" "cube_templateForceSpawn0-1"
+		"OnTrigger" "dropperSetAnimationopen0-1"
+		"OnTrigger" "!selfDisable0-1"
+		"OnTrigger" "dropper_triggerCancelPending0-1"
+	}
+	"origin" "-40 -40 -72"
+	editor
+	{
+		"color" "0 100 250"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4500]"
+	}
+}
+entity
+{
+	"id" "334"
+	"classname" "func_instance_io_proxy"
+	"targetname" "proxy"
+	connections
+	{
+		"OnProxyRelay" "respawnTrigger0-1"
+	}
+	"origin" "-24 -40 -72"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 2000]"
+	}
+}
+entity
+{
+	"id" "336"
+	"classname" "func_instance_parms"
+	"parm1" "$auto_respawn boolean 1"
+	"origin" "-8 -40 -72"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 2000]"
+	}
+}
+entity
+{
+	"id" "507"
+	"classname" "filter_activator_name"
+	"angles" "0 0 0"
+	"filtername" "antique_cube"
+	"negated" "0"
+	"PassCallerWhenTested" "0"
+	"targetname" "cube_filter"
+	"origin" "-24 -24 -72"
+	editor
+	{
+		"color" "0 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 4500]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}
