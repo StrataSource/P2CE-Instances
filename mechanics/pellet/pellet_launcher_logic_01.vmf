@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10812"
-	"mapversion" "61"
+	"editorbuild" "10988"
+	"mapversion" "65"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -29,33 +29,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(75.9147 -14.8445 78.277)"
-			"angle" "[46.4 165.606 0]"
+			"position" "(-33.928 39.9195 84.9306)"
+			"angle" "[41.2 -34.8 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(1996.39 4690.47 65536)"
+			"position" "(-73.4464 -1568.31 65536)"
 			"zoom" "1.07496"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(66304 4653.64 77.5056)"
-			"zoom" "1.28994"
+			"position" "(65152 -1652.88 78.1772)"
+			"zoom" "2.67483"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(3100.96 -59904 223.24)"
-			"zoom" "7.98701"
+			"position" "(4807.47 -67136 2384.08)"
+			"zoom" "0.62208"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "61"
+	"mapversion" "65"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -69,13 +69,14 @@ entity
 	"id" "1986"
 	"classname" "logic_gate"
 	"angles" "0 0 0"
-	"mode" "1"
+	"mode" "0"
 	"spawnflags" "0"
 	"startdisabled" "0"
 	"targetname" "respawn_gate"
 	connections
 	{
 		"OnResultTrue" "respawn_rlEnable0-1"
+		"OnResultFalse" "respawn_rlDisable0-1"
 	}
 	"origin" "-8 24 48"
 	editor
@@ -113,12 +114,13 @@ entity
 	"classname" "logic_relay"
 	"angles" "0 0 0"
 	"spawnflags" "0"
-	"startdisabled" "0"
+	"startdisabled" "1"
 	"targetname" "respawn_rl"
 	connections
 	{
-		"OnTrigger" "launcherLaunchBall0-1"
+		"OnTrigger" "launcherLaunchBall0.01-1"
 		"OnTrigger" "!selfDisable0.01-1"
+		"OnTrigger" "ballSetTime00-1"
 	}
 	"origin" "-24 24 48"
 	editor
@@ -491,10 +493,12 @@ entity
 	"ballradius" "12"
 	"ballrespawntime" "2"
 	"balltype" "0"
+	"infinitelightcolor" "77 179 77 11"
 	"maxballbounces" "-1"
 	"maxspeed" "$ball_speed"
 	"minlifeafterportal" "6"
 	"minspeed" "$ball_speed"
+	"normallightcolor" "218 76 26 11"
 	"spawnflags" "4096"
 	"targetname" "launcher"
 	connections
@@ -1483,7 +1487,6 @@ entity
 		"OnProxyRelay" "enableTrigger0-1"
 		"OnProxyRelay" "disableTrigger0-1"
 		"OnProxyRelay" "respawnTrigger0-1"
-		"OnProxyRelay" "0-1"
 	}
 	"origin" "24 -24 48"
 	editor

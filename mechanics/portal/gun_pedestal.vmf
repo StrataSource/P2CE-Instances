@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10985"
-	"mapversion" "79"
+	"editorbuild" "10988"
+	"mapversion" "81"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -35,33 +35,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(-11.5453 -76.486 94.7789)"
-			"angle" "[42 70.0055 0]"
+			"position" "(28.4932 13.0104 78.2331)"
+			"angle" "[65.1999 -126.399 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(40.8519 4.35779 65536)"
-			"zoom" "9.58446"
+			"position" "(-40 -56 65536)"
+			"zoom" "2.60653"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65536 -0.398512 14.9238)"
-			"zoom" "13.8013"
+			"position" "(65536 -56 16)"
+			"zoom" "9.5844"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(-8.63719 -65536 14.8771)"
-			"zoom" "19.8743"
+			"position" "(-40 -65536 16)"
+			"zoom" "0.62208"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "79"
+	"mapversion" "81"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -2192,27 +2192,9 @@ entity
 	"classname" "hammer_notes"
 	"angles" "-0 89.9999 0"
 	"color" "255 255 255"
-	"message" "> Make sure to give it an unique name and a"
+	"message" "> Make sure to give it a Start Constrained flag!"
 	"textsize" "4"
 	"origin" "-54 44 60"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupid" "29"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 14000]"
-	}
-}
-entity
-{
-	"id" "2937"
-	"classname" "hammer_notes"
-	"angles" "-0 89.9999 0"
-	"color" "255 255 255"
-	"message" "> Start Constrained flag!"
-	"textsize" "4"
-	"origin" "-54 44 54"
 	editor
 	{
 		"color" "220 30 220"
@@ -3174,7 +3156,7 @@ entity
 	"targetname" "proxy"
 	connections
 	{
-		"OnProxyRelay" "enableTrigger0-1"
+		"OnProxyRelay" "enableTrigger01"
 	}
 	"origin" "16 -8 24"
 	editor

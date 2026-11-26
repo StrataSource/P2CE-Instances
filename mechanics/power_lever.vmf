@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10946"
-	"mapversion" "10"
+	"editorbuild" "10988"
+	"mapversion" "12"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,40 +23,114 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(62.3179 -25.1867 29.6204)"
-			"angle" "[21.1999 159.608 0]"
+			"position" "(58.1578 10.929 27.6191)"
+			"angle" "[36.4 177.2 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(59.8405 67.3421 65472)"
-			"zoom" "2.67484"
+			"position" "(2 -4.5 65536)"
+			"zoom" "1.07496"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(66624 79.0441 0.309181)"
-			"zoom" "5.54647"
+			"position" "(65536 -4.5 0)"
+			"zoom" "2.67483"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(1284.44 192 -27.5821)"
-			"zoom" "6.65586"
+			"position" "(2 -65536 0)"
+			"zoom" "0.62208"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "10"
+	"mapversion" "12"
 	"classname" "worldspawn"
-	"skyname" "sky_black_nofog"
-	"maxpropscreenwidth" "-1"
-	"detailvbsp" "detail.vbsp"
 	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
 	"maxblobcount" "250"
 	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "1190"
+	"classname" "ambient_generic"
+	"angles" "0 0 0"
+	"cspinup" "0"
+	"fadeinsecs" "0"
+	"fadeoutsecs" "0"
+	"haddons_enabled" "-1"
+	"haddons_infrange" "-1"
+	"haddons_mode" "-1"
+	"health" "10"
+	"lfomodpitch" "0"
+	"lfomodvol" "0"
+	"lforate" "0"
+	"lfotype" "0"
+	"message" "World.LightPowerOnMd"
+	"pitch" "100"
+	"pitchstart" "100"
+	"preset" "0"
+	"radius" "1250"
+	"soundflags" "0"
+	"sourceentityname" "power_lever_mover"
+	"spawnflags" "48"
+	"spindown" "0"
+	"spinup" "0"
+	"targetname" "flip_sfx"
+	"volstart" "0"
+	"origin" "8 -24 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1231"
+	"classname" "ambient_generic"
+	"angles" "0 0 0"
+	"cspinup" "0"
+	"fadeinsecs" "0"
+	"fadeoutsecs" "0"
+	"haddons_enabled" "-1"
+	"haddons_infrange" "-1"
+	"haddons_mode" "-1"
+	"health" "10"
+	"lfomodpitch" "0"
+	"lfomodvol" "0"
+	"lforate" "0"
+	"lfotype" "0"
+	"message" "World.LightPowerOff05"
+	"pitch" "100"
+	"pitchstart" "100"
+	"preset" "0"
+	"radius" "1250"
+	"soundflags" "0"
+	"sourceentityname" "power_lever_mover"
+	"spawnflags" "48"
+	"spindown" "0"
+	"spinup" "0"
+	"targetname" "reset_sfx"
+	"volstart" "0"
+	"origin" "8 24 8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
 }
 entity
 {
@@ -156,7 +230,6 @@ entity
 	"lip" "0"
 	"locked_sentence" "0"
 	"loopmovesound" "0"
-	"noise1" "World.LightPowerOnMd"
 	"origin" "2 -4.5 0"
 	"renderamt" "255"
 	"rendercolor" "255 255 255"
@@ -165,10 +238,9 @@ entity
 	"shadowdepthnocache" "0"
 	"solid" "6"
 	"solidbsp" "1"
-	"spawnflags" "132"
+	"spawnflags" "4228"
 	"spawnpos" "0"
 	"speed" "300"
-	"startclosesound" "World.LightPowerOff05"
 	"targetname" "power_lever_mover"
 	"unlocked_sentence" "0"
 	"viewhideflags" "0"
@@ -423,6 +495,7 @@ entity
 		"OnTrigger" "power_lever_sparksSparkOnce0-1"
 		"OnTrigger" "power_lever_buttonLock0-1"
 		"OnTrigger" "proxyProxyRelay10-1"
+		"OnTrigger" "flip_sfxPlaySound0-1"
 	}
 	"origin" "8 -8 -24"
 	editor
@@ -638,6 +711,7 @@ entity
 		"OnTrigger" "on_spriteHideSprite0-1"
 		"OnTrigger" "power_lever_buttonUnlock0-1"
 		"OnTrigger" "proxyProxyRelay20-1"
+		"OnTrigger" "reset_sfxPlaySound0-1"
 	}
 	"origin" "8 24 -24"
 	editor

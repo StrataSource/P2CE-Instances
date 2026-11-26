@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10953"
-	"mapversion" "44"
+	"editorbuild" "10988"
+	"mapversion" "45"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -15,7 +15,7 @@ viewsettings
 	"bSnapToGrid" "1"
 	"bShowGrid" "1"
 	"bShowLogicalGrid" "1"
-	"nGridSpacing" "8"
+	"nGridSpacing" "2"
 	"bShow3DGrid" "0"
 	"nInstanceVisibility" "2"
 	views
@@ -23,33 +23,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(-36.8913 25.5899 165.885)"
-			"angle" "[-48.4002 -16.7837 0]"
+			"position" "(186.249 39.6192 72.2576)"
+			"angle" "[6.39994 -172.799 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(-1917.65 -452.538 0)"
-			"zoom" "1.07496"
+			"position" "(5394.38 3691.54 65520)"
+			"zoom" "0.0393453"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(0 -449.643 531.995)"
-			"zoom" "1.54791"
+			"position" "(65536 -65.2844 44.0664)"
+			"zoom" "13.8015"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(-2420.76 0 202.711)"
-			"zoom" "1.54794"
+			"position" "(5607.47 32 2368.08)"
+			"zoom" "0.62208"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "44"
+	"mapversion" "45"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -190,6 +190,23 @@ world
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
+	}
+}
+entity
+{
+	"id" "3384"
+	"classname" "hammer_notes"
+	"angles" "-0 180 0"
+	"color" "255 255 255"
+	"message" "> $start_disabled(boolean): Start with the automatic trigger disabled."
+	"textsize" "4"
+	"origin" "-80 -86 36"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1000]"
 	}
 }
 entity

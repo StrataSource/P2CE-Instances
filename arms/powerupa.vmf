@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10981"
-	"mapversion" "8"
+	"editorbuild" "10988"
+	"mapversion" "9"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,33 +23,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(88.6393 195.338 194.546)"
-			"angle" "[28.4 -130 0]"
+			"position" "(77.74 145.699 75.074)"
+			"angle" "[16.4 -169.998 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(20.5109 -35.5759 65536)"
-			"zoom" "1.85751"
+			"position" "(452.088 -2626.67 65536)"
+			"zoom" "7.98698"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65536 -57.6072 81.0797)"
-			"zoom" "2.22902"
+			"position" "(65920 -2331.84 16.1739)"
+			"zoom" "7.98698"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(37.583 -65536 97.0683)"
-			"zoom" "3.20978"
+			"position" "(883.317 -68064 173.506)"
+			"zoom" "2.67482"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "8"
+	"mapversion" "9"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -1605,7 +1605,7 @@ entity
 	"mdl_skin_on" "0"
 	"target_mdl" "arm_*"
 	"targetname" "flicker"
-	"total_time" "1.5"
+	"total_time" "1.2"
 	"variance" "0.02"
 	"origin" "8 -88 40"
 	editor

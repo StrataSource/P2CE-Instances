@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10981"
-	"mapversion" "50"
+	"editorbuild" "10988"
+	"mapversion" "51"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -29,33 +29,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(43.2586 -87.3698 106.803)"
-			"angle" "[25.6 76.8101 0]"
+			"position" "(31.0946 -79.2933 172.529)"
+			"angle" "[45.1999 84.8002 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(114.81 -46.0259 65536)"
-			"zoom" "2.15691"
+			"position" "(-9.44641 -2016.31 65536)"
+			"zoom" "1.07496"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65920 -314.607 68.8398)"
-			"zoom" "3.20978"
+			"position" "(65216 -2100.88 78.1772)"
+			"zoom" "2.67483"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(2468.78 5632 17.3285)"
-			"zoom" "4.62213"
+			"position" "(4871.47 -67584 2384.08)"
+			"zoom" "0.62208"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "50"
+	"mapversion" "51"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"

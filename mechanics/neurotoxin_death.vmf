@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10985"
-	"mapversion" "11"
+	"editorbuild" "10988"
+	"mapversion" "13"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,33 +23,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(9.40415 5.48556 58.1513)"
-			"angle" "[84.3999 98.8157 0]"
+			"position" "(0.406415 3.72166 48.901)"
+			"angle" "[80 -95.9998 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(7.70884 17.6852 0)"
-			"zoom" "6.65587"
+			"position" "(-8 8 65536)"
+			"zoom" "1.07496"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(0 14.9189 21.8399)"
-			"zoom" "5.54645"
+			"position" "(65536 8 8)"
+			"zoom" "2.67483"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(-20.7627 0 202.711)"
-			"zoom" "1.54794"
+			"position" "(-8 -65536 8)"
+			"zoom" "0.62208"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "11"
+	"mapversion" "13"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -63,7 +63,7 @@ entity
 	"id" "2"
 	"classname" "env_fade"
 	"angles" "0 0 0"
-	"duration" "$countdown_time"
+	"duration" "2.5"
 	"holdtime" "0"
 	"renderamt" "64"
 	"rendercolor" "172 184 31"
@@ -125,35 +125,13 @@ entity
 	"ctrl_type" "0"
 	"ctrl_value" "1"
 	"delay" "0.0"
-	"targetname" "start"
+	"targetname" "kill"
 	connections
 	{
 		"OnTrigger" "neuro_fadeFade0-1"
-		"OnTrigger" "kill_timerEnable0-1"
+		"OnTrigger" "neuro_dmgHurt2.5-1"
 	}
 	"origin" "-8 8 8"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 0]"
-	}
-}
-entity
-{
-	"id" "142"
-	"classname" "comp_relay"
-	"ctrl_type" "0"
-	"ctrl_value" "1"
-	"delay" "0.0"
-	"targetname" "stop"
-	connections
-	{
-		"OnTrigger" "kill_timerDisable0-1"
-		"OnTrigger" "neuro_fadeFadeReverse0-1"
-	}
-	"origin" "-8 24 8"
 	editor
 	{
 		"color" "220 30 220"
@@ -169,51 +147,12 @@ entity
 	"targetname" "proxy"
 	connections
 	{
-		"OnProxyRelay" "startTrigger0-1"
-		"OnProxyRelay" "stopTrigger0-1"
+		"OnProxyRelay" "killTrigger0-1"
 	}
-	"origin" "24 16 8"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 0]"
-	}
-}
-entity
-{
-	"id" "224"
-	"classname" "func_instance_parms"
-	"parm1" "$countdown_time float 60"
 	"origin" "24 0 8"
 	editor
 	{
 		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 0]"
-	}
-}
-entity
-{
-	"id" "237"
-	"classname" "logic_timer"
-	"angles" "0 0 0"
-	"refiretime" "$countdown_time"
-	"spawnflags" "0"
-	"startdisabled" "1"
-	"targetname" "kill_timer"
-	"userandomtime" "0"
-	connections
-	{
-		"OnTimer" "!selfKill0-1"
-		"OnTimer" "neuro_dmgHurt0-1"
-	}
-	"origin" "8 24 8"
-	editor
-	{
-		"color" "0 100 250"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 0]"

@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10985"
-	"mapversion" "24"
+	"editorbuild" "10988"
+	"mapversion" "25"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,33 +23,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(-550.966 126.8 182.946)"
-			"angle" "[63.9999 -29.5886 0]"
+			"position" "(515.201 49.01 -72.3828)"
+			"angle" "[66 178.401 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(268.394 401.67 0)"
-			"zoom" "1.85753"
+			"position" "(5554.38 -244.458 65344)"
+			"zoom" "0.0393453"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(0 17.4756 -82.9883)"
-			"zoom" "2.22899"
+			"position" "(66112 472.868 -177.77)"
+			"zoom" "9.5844"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(-1032.52 0 790.038)"
-			"zoom" "2.22903"
+			"position" "(5767.47 -3904 2192.08)"
+			"zoom" "0.62208"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "24"
+	"mapversion" "25"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -648,7 +648,6 @@ entity
 	"effects" "0"
 	"fanfriction" "20"
 	"maxspeed" "100"
-	"message" "World.GrinderLp"
 	"origin" "0 58 -101"
 	"renderamt" "255"
 	"rendercolor" "255 255 255"
