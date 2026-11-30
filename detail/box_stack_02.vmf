@@ -1,0 +1,2329 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10992"
+	"mapversion" "9"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "1"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(-129.185 -37.0281 13.4715)"
+			"angle" "[-6.80004 -20.0002 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(20.8535 -15.0285 65536)"
+			"zoom" "13.8015"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65536 -138.856 -0.0109212)"
+			"zoom" "512"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(0 0 0)"
+			"zoom" "0.25"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "9"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+	group
+	{
+		"id" "48"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "73"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "100"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "118"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "127"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "163"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "172"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "181"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "190"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "208"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "217"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "226"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "235"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "376"
+		editor
+		{
+			"color" "148 157 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+}
+entity
+{
+	"id" "540"
+	"classname" "prop_static"
+	"angles" "0 7 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-38.8862 -114.629 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "603"
+	"classname" "prop_static"
+	"angles" "0 355 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-24.4878 -118.761 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "611"
+	"classname" "prop_static"
+	"angles" "0 0.999956 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-20.8569 -131.407 0.0486"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "619"
+	"classname" "prop_static"
+	"angles" "0 266.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-12.4683 -119.637 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "631"
+	"classname" "prop_static"
+	"angles" "0 273.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-18.1024 -104.613 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "639"
+	"classname" "prop_static"
+	"angles" "0 247 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-39.5122 -100.481 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "647"
+	"classname" "prop_static"
+	"angles" "0 336.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-41.7659 -127.024 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "675"
+	"classname" "prop_static"
+	"angles" "0 339.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-16.9816 -78.6047 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "683"
+	"classname" "prop_static"
+	"angles" "0 273 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "0.446732 -70.0408 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "691"
+	"classname" "prop_static"
+	"angles" "0 302.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-29.6021 -72.8955 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "699"
+	"classname" "prop_static"
+	"angles" "0 243 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-56.4297 -82.6332 0.0371094"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "711"
+	"classname" "prop_static"
+	"angles" "0 257 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-43.665 -80.6841 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "719"
+	"classname" "prop_static"
+	"angles" "0 334.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-57.7278 -106.214 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "727"
+	"classname" "prop_static"
+	"angles" "0 320.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-62.4875 -129.363 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "735"
+	"classname" "prop_static"
+	"angles" "0 57 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-44.0977 -148.402 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "743"
+	"classname" "prop_static"
+	"angles" "0 85 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-24.4097 -149.268 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "751"
+	"classname" "prop_static"
+	"angles" "0 273.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-10.7465 -146.367 0.0488281"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "755"
+	"classname" "prop_static"
+	"angles" "0 290.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-81.238 -104.567 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "767"
+	"classname" "prop_static"
+	"angles" "0 124 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-69.1034 -93.919 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "930"
+	"classname" "prop_static"
+	"angles" "0 127 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-68.9116 -68.7265 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "934"
+	"classname" "prop_static"
+	"angles" "0 337.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "8.70043 -80.2544 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "938"
+	"classname" "prop_static"
+	"angles" "0 220.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-27.9281 -79.6624 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "942"
+	"classname" "prop_static"
+	"angles" "0 208.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-42.2151 -84.164 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "946"
+	"classname" "prop_static"
+	"angles" "0 214.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-52.2224 -75.6231 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "950"
+	"classname" "prop_static"
+	"angles" "0 120 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-52.7218 -90.0672 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "954"
+	"classname" "prop_static"
+	"angles" "0 127 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-39.731 -99.4861 0.0429688"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "958"
+	"classname" "prop_static"
+	"angles" "0 100.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-19.5972 -91.1147 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "962"
+	"classname" "prop_static"
+	"angles" "0 190 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-32.3681 -67.7368 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "966"
+	"classname" "prop_static"
+	"angles" "0 144 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "12.9423 -64.6777 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "970"
+	"classname" "prop_static"
+	"angles" "0 193 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-26.3107 -121.793 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "974"
+	"classname" "prop_static"
+	"angles" "0 156 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-12.6355 -119.588 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "978"
+	"classname" "prop_static"
+	"angles" "0 96.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "4.36208 -96.6621 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "982"
+	"classname" "prop_static"
+	"angles" "0 110.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-5.20754 -105.331 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "986"
+	"classname" "prop_static"
+	"angles" "0 188 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-7.5714 -76.2807 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "994"
+	"classname" "prop_static"
+	"angles" "0 270.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-42.2228 -48.6232 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "998"
+	"classname" "prop_static"
+	"angles" "0 298.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-59.118 -58.7681 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1146"
+	"classname" "prop_static"
+	"angles" "0 357.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-11.1251 -126.401 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1150"
+	"classname" "prop_static"
+	"angles" "0 208 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-69.3876 -178.956 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1154"
+	"classname" "prop_static"
+	"angles" "0 91 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-45.6322 -151.069 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1158"
+	"classname" "prop_static"
+	"angles" "0 79 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-40.0181 -137.181 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1162"
+	"classname" "prop_static"
+	"angles" "0 85 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-27.0623 -134.884 0.0054875"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1166"
+	"classname" "prop_static"
+	"angles" "0 350.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-37.8901 -125.319 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1170"
+	"classname" "prop_static"
+	"angles" "0 357.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-53.4211 -129.352 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1174"
+	"classname" "prop_static"
+	"angles" "0 331 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-59.7682 -150.212 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1178"
+	"classname" "prop_static"
+	"angles" "0 60.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-33.606 -155.228 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1182"
+	"classname" "prop_static"
+	"angles" "0 14.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-60.0664 -192.137 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1186"
+	"classname" "prop_static"
+	"angles" "0 63.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-79.1697 -125.518 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1190"
+	"classname" "prop_static"
+	"angles" "0 26.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-86.1669 -137.473 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1194"
+	"classname" "prop_static"
+	"angles" "0 327 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-79.2887 -165.171 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1198"
+	"classname" "prop_static"
+	"angles" "0 341 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-79.8909 -152.273 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1202"
+	"classname" "prop_static"
+	"angles" "0 58.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-55.9713 -168.927 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1206"
+	"classname" "prop_static"
+	"angles" "0 44.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper_4.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-33.446 -176.081 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1210"
+	"classname" "prop_static"
+	"angles" "0 141 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/traincar_interior/traincar_paper.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-12.5891 -159.782 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1214"
+	"classname" "prop_static"
+	"angles" "0 169 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/paper_single.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1.5"
+	"origin" "-9.67042 -140.292 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "48"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "25"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "48"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "74"
+	"classname" "prop_static"
+	"angles" "0 1 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.049227 16.2394 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "73"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "78"
+	"classname" "prop_static"
+	"angles" "0 1 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.049227 16.2394 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "73"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "101"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0.052382 -16.1048 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "100"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "105"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0.052382 -16.1048 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "100"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "119"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.248106 -32.4814 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "118"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "123"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.248106 -32.4814 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "118"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "128"
+	"classname" "prop_static"
+	"angles" "0 0.999991 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.370584 -48.6327 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "127"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "132"
+	"classname" "prop_static"
+	"angles" "0 0.999991 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.370584 -48.6327 0"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "127"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "146"
+	"classname" "prop_static"
+	"angles" "-0.0347791 -98.2665 360"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "6.18251 -109.664 -10.5065"
+	editor
+	{
+		"color" "0 148 105"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "150"
+	"classname" "prop_static"
+	"angles" "-6.67428e-07 3.2193 0.0284271"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-2.15814 -87.2281 0.496144"
+	editor
+	{
+		"color" "0 138 167"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "164"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 -8.12447 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "163"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "168"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 -8.12447 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "163"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "173"
+	"classname" "prop_static"
+	"angles" "0 1 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.049227 8.11494 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "172"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "177"
+	"classname" "prop_static"
+	"angles" "0 1 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.049227 8.11494 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "172"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "182"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0.052382 -24.2293 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "181"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "186"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0.052382 -24.2293 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "181"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "191"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.248106 -40.6059 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "190"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "195"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.248106 -40.6059 13.0576"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "190"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "209"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0.052382 -17.1117 26.1173"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "208"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "213"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0.052382 -17.1117 26.1173"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "208"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "218"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 -1.0069 26.1173"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "217"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "222"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 -1.0069 26.1173"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "217"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "227"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.098567 -6.65267 39.139"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "226"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "231"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.098567 -6.65267 39.139"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "226"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "236"
+	"classname" "prop_static"
+	"angles" "0 348.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.627246 -24.0424 39.139"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "235"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "240"
+	"classname" "prop_static"
+	"angles" "0 348.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.627246 -24.0424 39.139"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "235"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "341"
+	"classname" "prop_static"
+	"angles" "-0.00249218 -71.7208 0.000259399"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0.546461 -133.726 -10.5006"
+	editor
+	{
+		"color" "0 176 229"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "345"
+	"classname" "prop_static"
+	"angles" "-0.00789741 25.4079 269.996"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-8.76279 -72.161 7.86628"
+	editor
+	{
+		"color" "0 214 119"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "350"
+	"classname" "prop_static"
+	"angles" "8.33698 170.915 359.886"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-6.10157 -104.789 -8.8676"
+	editor
+	{
+		"color" "0 152 197"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "354"
+	"classname" "prop_static"
+	"angles" "6.62141 -19.6507 75.3621"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "3.05157 -53.4572 21.096"
+	editor
+	{
+		"color" "0 254 147"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "359"
+	"classname" "prop_static"
+	"angles" "-0.00122108 -161.302 180.402"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-25.7486 -89.4089 13.445"
+	editor
+	{
+		"color" "0 136 185"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "363"
+	"classname" "prop_static"
+	"angles" "5.03234 -25.6248 74.7438"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "3.90604 -46.5433 35.3493"
+	editor
+	{
+		"color" "0 170 247"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "372"
+	"classname" "prop_static"
+	"angles" "4.5588 -13.3464 185.667"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.912779 -80.9252 26.4084"
+	editor
+	{
+		"color" "0 132 101"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "377"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_lid_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.752681 -13.7545 52.1554"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "376"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "381"
+	"classname" "prop_static"
+	"angles" "0 358.5 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_office/filebox_1980.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-0.752681 -13.7545 52.1554"
+	editor
+	{
+		"color" "148 157 0"
+		"groupid" "376"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}
