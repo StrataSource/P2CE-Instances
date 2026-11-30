@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10812"
-	"mapversion" "11"
+	"editorbuild" "10992"
+	"mapversion" "13"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,33 +23,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(-19.8813 -39.4182 -21.623)"
-			"angle" "[79.2 86.4067 0]"
+			"position" "(114.248 12.3411 189.279)"
+			"angle" "[59.6 -164.4 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(1203.86 -691.483 65152)"
-			"zoom" "6.65584"
+			"position" "(535.226 -1211.35 65152)"
+			"zoom" "1.07495"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65792 -2644.89 2779.13)"
-			"zoom" "0.518399"
+			"position" "(65952 -1108.19 -73.2472)"
+			"zoom" "0.120564"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(1153.47 -66304 -361.382)"
-			"zoom" "9.58441"
+			"position" "(540.263 -1088 -301.51)"
+			"zoom" "0.895796"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "11"
+	"mapversion" "13"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -265,9 +265,8 @@ entity
 	connections
 	{
 		"OnEndTouchAll" "dropperSetAnimationclose0.5-1"
-		"OnEndTouchAll" "!activatorAddOutputOnUser1 !self:Dissolve::0:10-1"
-		"OnEndTouchAll" "fake_cube_sfxPlaySound2.5-1"
 		"OnEndTouchAll" "respawnEnable1.2-1"
+		"OnEndTouchAll" "fake_cube_sfxPlaySound2.5-1"
 	}
 	solid
 	{
@@ -409,15 +408,20 @@ entity
 	"ctrl_value" "$auto_respawn"
 	"delay" "0.0"
 	"delay2" "0.0"
-	"inp_name" "Trigger"
+	"inp_name" "trigger"
 	"out_ent" "antique_cube"
-	"out_name" "OnFizzled"
-	"params_fmt" "{1}"
+	"out_name" "onfizzled"
+	"params_fmt" "0"
 	"params_mode1" "legacy"
 	"params_mode2" "legacy"
 	"params_mode3" "legacy"
 	"params_mode4" "legacy"
 	"params_mode5" "legacy"
+	"params_pos1" "-40 -24 -72"
+	"params_pos2" "-40 -24 -72"
+	"params_pos3" "-40 -24 -72"
+	"params_pos4" "-40 -24 -72"
+	"params_pos5" "-40 -24 -72"
 	"target_local" "respawn"
 	"times" "-1"
 	"origin" "-40 -24 -72"
@@ -439,9 +443,9 @@ entity
 	"targetname" "respawn"
 	connections
 	{
-		"OnTrigger" "antique_cubeFireUser10-1"
-		"OnTrigger" "cube_templateForceSpawn0-1"
-		"OnTrigger" "dropperSetAnimationopen0-1"
+		"OnTrigger" "antique_cubeDissolve0-1"
+		"OnTrigger" "cube_templateForceSpawn0.01-1"
+		"OnTrigger" "dropperSetAnimationopen0.01-1"
 		"OnTrigger" "!selfDisable0-1"
 		"OnTrigger" "dropper_triggerCancelPending0-1"
 	}

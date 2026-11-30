@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10985"
-	"mapversion" "10"
+	"editorbuild" "10988"
+	"mapversion" "11"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,33 +23,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(-50.1332 134.578 210.527)"
-			"angle" "[30 -90.3838 0]"
+			"position" "(16.3348 3.43727 111.947)"
+			"angle" "[49.6 -49.9995 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(-0.85809 -2.83674 0)"
-			"zoom" "49.4536"
+			"position" "(668.97 -471.491 65536)"
+			"zoom" "0.359999"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(0 -172.252 18.8181)"
-			"zoom" "2.67479"
+			"position" "(65856 -105.975 -1027.72)"
+			"zoom" "0.360001"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(888.546 0 38.9676)"
-			"zoom" "16.5619"
+			"position" "(444.263 -128 82.4904)"
+			"zoom" "0.895796"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "10"
+	"mapversion" "11"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -57,130 +57,6 @@ world
 	"maxprojectedtextures" "8"
 	"maxpropscreenwidth" "-1"
 	"skyname" "sky_black_nofog"
-	solid
-	{
-		"id" "332"
-		side
-		{
-			"id" "43"
-			"plane" "(-48 -3 128) (48 -3 128) (48 -5 128)"
-			point_data
-			{
-				"numpts" "4"
-				"point" "0 -48 -3 128"
-				"point" "1 48 -3 128"
-				"point" "2 48 -5 128"
-				"point" "3 -48 -5 128"
-			}
-			"material" "TOOLS/TOOLSBLOCKLIGHT"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "44"
-			"plane" "(-48 -5 0) (48 -5 0) (48 -3 0)"
-			point_data
-			{
-				"numpts" "4"
-				"point" "0 -48 -5 0"
-				"point" "1 48 -5 0"
-				"point" "2 48 -3 0"
-				"point" "3 -48 -3 0"
-			}
-			"material" "TOOLS/TOOLSBLOCKLIGHT"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "45"
-			"plane" "(-48 -3 128) (-48 -5 128) (-48 -5 0)"
-			point_data
-			{
-				"numpts" "4"
-				"point" "0 -48 -3 128"
-				"point" "1 -48 -5 128"
-				"point" "2 -48 -5 0"
-				"point" "3 -48 -3 0"
-			}
-			"material" "TOOLS/TOOLSBLOCKLIGHT"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "46"
-			"plane" "(48 -3 0) (48 -5 0) (48 -5 128)"
-			point_data
-			{
-				"numpts" "4"
-				"point" "0 48 -3 0"
-				"point" "1 48 -5 0"
-				"point" "2 48 -5 128"
-				"point" "3 48 -3 128"
-			}
-			"material" "TOOLS/TOOLSBLOCKLIGHT"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "47"
-			"plane" "(48 -3 128) (-48 -3 128) (-48 -3 0)"
-			point_data
-			{
-				"numpts" "4"
-				"point" "0 48 -3 128"
-				"point" "1 -48 -3 128"
-				"point" "2 -48 -3 0"
-				"point" "3 48 -3 0"
-			}
-			"material" "TOOLS/TOOLSBLOCKLIGHT"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "48"
-			"plane" "(48 -5 0) (-48 -5 0) (-48 -5 128)"
-			point_data
-			{
-				"numpts" "4"
-				"point" "0 48 -5 0"
-				"point" "1 -48 -5 0"
-				"point" "2 -48 -5 128"
-				"point" "3 48 -5 128"
-			}
-			"material" "TOOLS/TOOLSBLOCKLIGHT"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		editor
-		{
-			"color" "0 206 211"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
 	solid
 	{
 		"id" "2"

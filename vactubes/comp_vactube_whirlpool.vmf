@@ -1,0 +1,484 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10985"
+	"mapversion" "5"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "32"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(-112.162 392.736 1668.5)"
+			"angle" "[40.7997 -38.397 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(416.807 -70.1691 65536)"
+			"zoom" "0.36"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(0 -72.1506 1295.43)"
+			"zoom" "19.2312"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(71.7778 -65536 48.9217)"
+			"zoom" "1.85752"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "5"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "621"
+	"classname" "func_instance"
+	"angles" "60.0005 180 -179.999"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_05.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "459 1.00016 795.431"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1166"
+	"classname" "func_instance"
+	"angles" "60 179.999 90"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_06.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "181.872 321 955.431"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1421"
+	"classname" "func_instance"
+	"angles" "75.0005 3.08211e-08 -179.999"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_06.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "-151 -62.9998 1147.04"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1442"
+	"classname" "func_instance"
+	"angles" "75 -0.00196956 89.9991"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_06.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "219.915 -447 1246.43"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2658"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_bts/vactube_connector.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "184 -70 65"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2713"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_bts/vactube_connector.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-149 -70 258"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2717"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_bts/vactube_connector.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "284 -8 373"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2725"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_bts/vactube_connector.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-159 -8 629"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2729"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_bts/vactube_connector.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "459 -8 795"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2737"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_bts/vactube_connector.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "-151 -71 1147"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "2749"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_bts/vactube_connector.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "591 -71 1345"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "28"
+	"classname" "func_instance"
+	"angles" "89.9999 90 0"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_01.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "0 0.000156045 -0.00416923"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "70"
+	"classname" "func_instance"
+	"angles" "75 -4.14638e-10 -180"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_02.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "-63 -63.9998 -0.697422"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "101"
+	"classname" "func_instance"
+	"angles" "75 -0.000201442 89.9997"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_02.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "60.6385 -192 32.4314"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "263"
+	"classname" "func_instance"
+	"angles" "60.0001 -180 -180"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_03.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "184 -63.9998 65.4314"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "297"
+	"classname" "func_instance"
+	"angles" "60 179.999 90"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_03.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "17.7231 128 161.431"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "391"
+	"classname" "func_instance"
+	"angles" "75.0005 3.08211e-08 -179.999"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_03.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "-149 -63.9998 257.738"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "409"
+	"classname" "func_instance"
+	"angles" "75 -0.00196956 89.999"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_04.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "36.4578 -256 307.431"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "452"
+	"classname" "func_instance"
+	"angles" "60.0005 -180 -179.999"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_04.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "284 0.000156045 373.431"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "479"
+	"classname" "func_instance"
+	"angles" "60 179.999 90.0001"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_04.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "62.2975 256 501.431"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "548"
+	"classname" "func_instance"
+	"angles" "75.0005 3.50475e-08 -179.999"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_05.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "-159 1.00016 629.609"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "585"
+	"classname" "func_instance"
+	"angles" "75 -0.00196956 89.999"
+	"file" "p2ce-instances/vactubes/vactube_junction_curve_05.vmf"
+	"fixup_style" "0"
+	"replace01" "$reverse ???"
+	"origin" "150.096 -319 712.431"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

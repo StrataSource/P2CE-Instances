@@ -3,7 +3,7 @@ versioninfo
 	"editorextension" "strata"
 	"editorversion" "400"
 	"editorbuild" "10988"
-	"mapversion" "12"
+	"mapversion" "14"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,25 +23,25 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(58.1578 10.929 27.6191)"
-			"angle" "[36.4 177.2 0]"
+			"position" "(52.3558 -24.8325 30.1743)"
+			"angle" "[33.9998 171.201 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(2 -4.5 65536)"
-			"zoom" "1.07496"
+			"position" "(80.689 926.62 -64)"
+			"zoom" "2.60653"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65536 -4.5 0)"
-			"zoom" "2.67483"
+			"position" "(65216 25.6619 -2.01743)"
+			"zoom" "3.85175"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(2 -65536 0)"
+			"position" "(4871.47 -3456 2320.08)"
 			"zoom" "0.62208"
 		}
 	}
@@ -49,7 +49,7 @@ viewsettings
 world
 {
 	"id" "1"
-	"mapversion" "12"
+	"mapversion" "14"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -250,7 +250,6 @@ entity
 	{
 		"OnOpen" "on_pulledTrigger0-1"
 		"OnFullyClosed" "on_resetTrigger0-1"
-		"OnFullyOpen" "auto_reset_rlTrigger0-1"
 	}
 	solid
 	{
@@ -493,11 +492,10 @@ entity
 		"OnTrigger" "off_spriteHideSprite0-1"
 		"OnTrigger" "on_spriteShowSprite0-1"
 		"OnTrigger" "power_lever_sparksSparkOnce0-1"
-		"OnTrigger" "power_lever_buttonLock0-1"
-		"OnTrigger" "proxyProxyRelay10-1"
 		"OnTrigger" "flip_sfxPlaySound0-1"
+		"OnTrigger" "proxyProxyRelay10-1"
 	}
-	"origin" "8 -8 -24"
+	"origin" "8 -16 -24"
 	editor
 	{
 		"color" "220 30 220"
@@ -539,10 +537,11 @@ entity
 	"unlocked_sound" "0"
 	"viewhideflags" "0"
 	"vrad_brush_cast_shadows" "0"
-	"wait" "3"
+	"wait" "$delay_until_reset"
 	connections
 	{
-		"OnPressed" "power_lever_moverOpen0-1"
+		"OnIn" "power_lever_moverOpen0-1"
+		"OnOut" "power_lever_moverClose0-1"
 	}
 	solid
 	{
@@ -686,9 +685,9 @@ entity
 	"targetname" "reset"
 	connections
 	{
-		"OnTrigger" "power_lever_moverClose0-1"
+		"OnTrigger" "power_lever_buttonPressOut0-1"
 	}
-	"origin" "8 8 -24"
+	"origin" "8 0 -24"
 	editor
 	{
 		"color" "220 30 220"
@@ -709,11 +708,10 @@ entity
 	{
 		"OnTrigger" "off_spriteShowSprite0-1"
 		"OnTrigger" "on_spriteHideSprite0-1"
-		"OnTrigger" "power_lever_buttonUnlock0-1"
-		"OnTrigger" "proxyProxyRelay20-1"
 		"OnTrigger" "reset_sfxPlaySound0-1"
+		"OnTrigger" "proxyProxyRelay20-1"
 	}
-	"origin" "8 24 -24"
+	"origin" "8 16 -24"
 	editor
 	{
 		"color" "220 30 220"
@@ -744,7 +742,6 @@ entity
 {
 	"id" "421"
 	"classname" "func_instance_parms"
-	"parm1" "$auto_reset boolean 0"
 	"parm2" "$delay_until_reset float 1"
 	"origin" "8 -24 -8"
 	editor
@@ -753,95 +750,6 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 4000]"
-	}
-}
-entity
-{
-	"id" "582"
-	"classname" "hammer_notes"
-	"angles" "-0 180 -5.46415e-05"
-	"color" "255 255 255"
-	"message" "> $auto_reset(boolean): Reset lever"
-	"textsize" "3"
-	"origin" "4 -32 34"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 4500]"
-	}
-}
-entity
-{
-	"id" "698"
-	"classname" "hammer_notes"
-	"angles" "-0 -180 -5.46415e-05"
-	"color" "255 255 255"
-	"message" "> after a delay."
-	"textsize" "3"
-	"origin" "4 -32 30"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 4500]"
-	}
-}
-entity
-{
-	"id" "796"
-	"classname" "hammer_notes"
-	"angles" "-0 -180 -5.46415e-05"
-	"color" "255 255 255"
-	"message" "> $delay_until_reset(float): Delay"
-	"textsize" "3"
-	"origin" "4 -32 24"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 4500]"
-	}
-}
-entity
-{
-	"id" "840"
-	"classname" "hammer_notes"
-	"angles" "-0 180 -5.46415e-05"
-	"color" "255 255 255"
-	"message" "> between pulling lever and resetting."
-	"textsize" "3"
-	"origin" "4 -32 20"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 4500]"
-	}
-}
-entity
-{
-	"id" "1135"
-	"classname" "comp_relay"
-	"ctrl_type" "0"
-	"ctrl_value" "$auto_reset"
-	"delay" "$delay_until_reset"
-	"targetname" "auto_reset_rl"
-	connections
-	{
-		"OnTrigger" "power_lever_moverClose0-1"
-	}
-	"origin" "8 -24 -24"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 5000]"
 	}
 }
 cameras

@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10981"
-	"mapversion" "7"
+	"editorbuild" "10988"
+	"mapversion" "8"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,33 +23,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(-22.1391 -84.618 65.1819)"
-			"angle" "[0.40021 91.1989 0]"
+			"position" "(-158.953 -5.71928 89.3354)"
+			"angle" "[21.6 28.8013 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(79.961 52.621 65536)"
-			"zoom" "2.22903"
+			"position" "(589.945 1852.26 -64)"
+			"zoom" "2.22902"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(0 64.1057 12.3733)"
-			"zoom" "4.62211"
+			"position" "(384 1891.03 -55.425)"
+			"zoom" "4.62209"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(-5.80039 -65536 49.3948)"
-			"zoom" "9.5844"
+			"position" "(657.584 -3008 41.752)"
+			"zoom" "5.54651"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "7"
+	"mapversion" "8"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -144,7 +144,7 @@ entity
 	"rendermode" "0"
 	"setbodygroup" "0"
 	"shadowdepthnocache" "0"
-	"skin" "0"
+	"skin" "1"
 	"solid" "6"
 	"spawnflags" "0"
 	"startdisabled" "0"
@@ -201,7 +201,7 @@ entity
 	"rendermode" "0"
 	"setbodygroup" "0"
 	"shadowdepthnocache" "0"
-	"skin" "0"
+	"skin" "1"
 	"solid" "6"
 	"spawnflags" "0"
 	"startdisabled" "0"
