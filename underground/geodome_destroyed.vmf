@@ -1,0 +1,972 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10988"
+	"mapversion" "8"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "16"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(-428.492 -3138.51 -504.717)"
+			"angle" "[12 67.6002 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(8.81856 3.72816 65536)"
+			"zoom" "9.5844"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65536 -1437.47 -29.3214)"
+			"zoom" "1.54793"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(0 0 0)"
+			"zoom" "0.25"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "8"
+	"classname" "worldspawn"
+	"skyname" "sky_black_nofog"
+	"maxpropscreenwidth" "-1"
+	"detailvbsp" "detail.vbsp"
+	"detailmaterial" "detail/detailsprites"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_underground/geodome_exterior_destroyed.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "17"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_underground/geodome_interior_destroyed.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "36"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_underground/geodome_exo_support.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "51"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_underground/geodome_exterior_3072_exo.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "126"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable01"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "750"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable01_1"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "5"
+	"origin" "15 -41 -1768"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 15500]"
+	}
+}
+entity
+{
+	"id" "131"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "800"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "18"
+	"origin" "911 -11 -1504"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 25000]"
+	}
+}
+entity
+{
+	"id" "136"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable03"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "750"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable03_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "24"
+	"origin" "-22 -31 -1768"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 24500]"
+	}
+}
+entity
+{
+	"id" "141"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable03"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "600"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable03_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "8"
+	"origin" "-30 -15 -1768"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 26500]"
+	}
+}
+entity
+{
+	"id" "146"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "2000"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "10"
+	"origin" "-1482 -20 -933"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 16000]"
+	}
+}
+entity
+{
+	"id" "151"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"positioninterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "25"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "2"
+	"origin" "0 0 -1768"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[500 -26572]"
+	}
+}
+entity
+{
+	"id" "156"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable01"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "1000"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable01_1"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "2"
+	"origin" "26 -7 -1768"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 18500]"
+	}
+}
+entity
+{
+	"id" "161"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable03"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "850"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable03_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "3"
+	"origin" "-30 17 -1768"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 26000]"
+	}
+}
+entity
+{
+	"id" "166"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable03"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "2400"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable03_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "12"
+	"origin" "-454 1369 -949"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 27000]"
+	}
+}
+entity
+{
+	"id" "171"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"positioninterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "100"
+	"spawnflags" "0"
+	"subdiv" "6"
+	"targetname" "cable01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "2"
+	"origin" "1572 -15 -825.57"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 20000]"
+	}
+}
+entity
+{
+	"id" "176"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable01"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "1000"
+	"spawnflags" "0"
+	"subdiv" "6"
+	"targetname" "cable01_1"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "4"
+	"origin" "1178 -879 -944"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 18000]"
+	}
+}
+entity
+{
+	"id" "181"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"positioninterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "25"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "2"
+	"origin" "483 -1521 -830.87"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 21000]"
+	}
+}
+entity
+{
+	"id" "186"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "2000"
+	"spawnflags" "0"
+	"subdiv" "6"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "6"
+	"origin" "-430 -1425 -928"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 22500]"
+	}
+}
+entity
+{
+	"id" "191"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "1200"
+	"spawnflags" "0"
+	"subdiv" "6"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "8"
+	"origin" "-470 -1408 -928"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 23000]"
+	}
+}
+entity
+{
+	"id" "196"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "1600"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "16"
+	"origin" "-1270 -943 -816"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 23500]"
+	}
+}
+entity
+{
+	"id" "201"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable01"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "800"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable01_1"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "8"
+	"origin" "931 8 -1480.57"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 19500]"
+	}
+}
+entity
+{
+	"id" "206"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable01"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "1000"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable01_1"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "12"
+	"origin" "890 -37 -1510.57"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 19000]"
+	}
+}
+entity
+{
+	"id" "211"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "1000"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "2"
+	"origin" "283 -883 -1491"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 27500]"
+	}
+}
+entity
+{
+	"id" "221"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"positioninterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "25"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable03"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "2"
+	"origin" "-1256 905 -826"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 16500]"
+	}
+}
+entity
+{
+	"id" "226"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "500"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "10"
+	"origin" "-1652 -1223 -1129"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 21500]"
+	}
+}
+entity
+{
+	"id" "231"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "850"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "6"
+	"origin" "-1024 -1408 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 22000]"
+	}
+}
+entity
+{
+	"id" "236"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "2000"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "4"
+	"origin" "666 -2063 -1167.36"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 20500]"
+	}
+}
+entity
+{
+	"id" "241"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable02"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "900"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable02_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "12"
+	"origin" "657 1944 -1103.36"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 24000]"
+	}
+}
+entity
+{
+	"id" "251"
+	"classname" "keyframe_rope"
+	"angles" "0 0 0"
+	"barbed" "0"
+	"breakable" "0"
+	"collide" "0"
+	"dangling" "0"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"MoveSpeed" "64"
+	"NextKey" "cable03"
+	"PositionInterpolator" "2"
+	"ropematerial" "cable/cable.vmt"
+	"Slack" "1200"
+	"spawnflags" "0"
+	"subdiv" "4"
+	"targetname" "cable03_01"
+	"texturescale" "1"
+	"type" "0"
+	"usewind" "0"
+	"width" "3"
+	"origin" "703 2185 -1244"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 17500]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

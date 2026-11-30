@@ -1,0 +1,675 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10988"
+	"mapversion" "6"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "1"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(8.50527 -5.99296 5.91574)"
+			"angle" "[33.1998 130.8 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(-129.038 -81.0132 65488)"
+			"zoom" "2.17211"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65216 -1.44678 3.97451)"
+			"zoom" "6.65583"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(4871.47 -3504 2336.08)"
+			"zoom" "0.62208"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "6"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_dynamic"
+	"AllowSilentDissolve" "1"
+	"angles" "0 0 0"
+	"animateeveryframe" "1"
+	"body" "0"
+	"collisiongroup" "0"
+	"disablebonefollowers" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"effects" "0"
+	"explodedamage" "0"
+	"explodemagnitude" "0"
+	"exploderadius" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"glowcolor" "255 255 255"
+	"glowdist" "1024"
+	"glowenabled" "0"
+	"glowstyle" "0"
+	"health" "0"
+	"holdanimation" "0"
+	"maxanimtime" "10"
+	"minanimtime" "5"
+	"minhealthdmg" "0"
+	"model" "models/props_gameplay/push_button_base.mdl"
+	"performancemode" "0"
+	"physdamagescale" "1.0"
+	"pressuredelay" "0"
+	"randomanimation" "0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"setbodygroup" "0"
+	"shadowdepthnocache" "0"
+	"skin" "0"
+	"solid" "6"
+	"spawnflags" "0"
+	"startdisabled" "0"
+	"suppressanimsounds" "0"
+	"targetname" "button_base"
+	"texframeindex" "0"
+	"viewhideflags" "0"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "42"
+	"classname" "prop_dynamic"
+	"AllowSilentDissolve" "1"
+	"angles" "0 0 0"
+	"animateeveryframe" "1"
+	"body" "0"
+	"collisiongroup" "0"
+	"disablebonefollowers" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"effects" "0"
+	"explodedamage" "0"
+	"explodemagnitude" "0"
+	"exploderadius" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"glowcolor" "255 255 255"
+	"glowdist" "1024"
+	"glowenabled" "0"
+	"glowstyle" "0"
+	"health" "0"
+	"holdanimation" "0"
+	"maxanimtime" "10"
+	"minanimtime" "5"
+	"minhealthdmg" "0"
+	"model" "models/props_gameplay/push_button_knob.mdl"
+	"modelscale" "1"
+	"parentname" "button_parent"
+	"performancemode" "0"
+	"physdamagescale" "1.0"
+	"pressuredelay" "0"
+	"randomanimation" "0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"setbodygroup" "0"
+	"shadowdepthnocache" "0"
+	"skin" "0"
+	"solid" "6"
+	"spawnflags" "0"
+	"startdisabled" "0"
+	"suppressanimsounds" "0"
+	"targetname" "button_knob"
+	"texframeindex" "0"
+	"viewhideflags" "0"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "86"
+	"classname" "env_sprite"
+	"angles" "0 0 0"
+	"disablereceiveshadows" "0"
+	"framerate" "10.0"
+	"glowproxysize" "1"
+	"hdrcolorscale" "1"
+	"model" "sprites/glow01.spr"
+	"renderamt" "128"
+	"rendercolor" "255 0 0"
+	"renderfx" "0"
+	"rendermode" "9"
+	"scale" "0.1"
+	"spawnflags" "1"
+	"targetname" "red_sprite"
+	"viewhideflags" "0"
+	"origin" "2 -1.85372 -4.69932"
+	editor
+	{
+		"color" "20 140 20"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "153"
+	"classname" "env_sprite"
+	"angles" "0 0 0"
+	"disablereceiveshadows" "0"
+	"framerate" "10.0"
+	"glowproxysize" "1"
+	"hdrcolorscale" "1"
+	"model" "sprites/glow01.spr"
+	"renderamt" "128"
+	"rendercolor" "0 255 0"
+	"renderfx" "0"
+	"rendermode" "9"
+	"scale" "0.1"
+	"spawnflags" "0"
+	"targetname" "green_sprite"
+	"viewhideflags" "0"
+	"origin" "2 0 -4.69932"
+	editor
+	{
+		"color" "20 140 20"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "188"
+	"classname" "func_door"
+	"_minlight" "0"
+	"angles" "0 0 0"
+	"collisiongroup" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"disableshadowdepth" "0"
+	"dmg" "0"
+	"drawinfastreflection" "0"
+	"effects" "0"
+	"forceclosed" "0"
+	"health" "0"
+	"ignoredebris" "0"
+	"lip" "0"
+	"locked_sentence" "0"
+	"loopmovesound" "0"
+	"movedir" "0 180 0"
+	"origin" "4.5 0 0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"shadowdepthnocache" "0"
+	"solid" "6"
+	"solidbsp" "1"
+	"spawnflags" "5132"
+	"spawnpos" "0"
+	"speed" "5"
+	"targetname" "button_parent"
+	"unlocked_sentence" "0"
+	"viewhideflags" "0"
+	"vrad_brush_cast_shadows" "0"
+	"wait" "-1"
+	solid
+	{
+		"id" "177"
+		side
+		{
+			"id" "1"
+			"plane" "(4 1 1) (5 1 1) (5 -1 1)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 4 1 1"
+				"point" "1 5 1 1"
+				"point" "2 5 -1 1"
+				"point" "3 4 -1 1"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "2"
+			"plane" "(4 -1 -1) (5 -1 -1) (5 1 -1)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 4 -1 -1"
+				"point" "1 5 -1 -1"
+				"point" "2 5 1 -1"
+				"point" "3 4 1 -1"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "3"
+			"plane" "(4 1 1) (4 -1 1) (4 -1 -1)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 4 1 1"
+				"point" "1 4 -1 1"
+				"point" "2 4 -1 -1"
+				"point" "3 4 1 -1"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "4"
+			"plane" "(5 1 -1) (5 -1 -1) (5 -1 1)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 5 1 -1"
+				"point" "1 5 -1 -1"
+				"point" "2 5 -1 1"
+				"point" "3 5 1 1"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "5"
+			"plane" "(5 1 1) (4 1 1) (4 1 -1)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 5 1 1"
+				"point" "1 4 1 1"
+				"point" "2 4 1 -1"
+				"point" "3 5 1 -1"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "6"
+			"plane" "(5 -1 -1) (4 -1 -1) (4 -1 1)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 5 -1 -1"
+				"point" "1 4 -1 -1"
+				"point" "2 4 -1 1"
+				"point" "3 5 -1 1"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
+	}
+}
+entity
+{
+	"id" "285"
+	"classname" "func_button"
+	"_minlight" "0"
+	"angles" "0 0 0"
+	"collisiongroup" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"disableshadowdepth" "0"
+	"drawinfastreflection" "0"
+	"effects" "0"
+	"health" "0"
+	"lip" "0"
+	"locked_sentence" "0"
+	"locked_sound" "0"
+	"min_use_angle" "0.8"
+	"movedir" "0 0 0"
+	"origin" "4 0 -1"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"shadowdepthnocache" "0"
+	"solid" "6"
+	"sounds" "4"
+	"spawnflags" "17409"
+	"speed" "5"
+	"targetname" "button"
+	"unlocked_sentence" "0"
+	"unlocked_sound" "0"
+	"viewhideflags" "0"
+	"vrad_brush_cast_shadows" "0"
+	"wait" "$delay_before_reset"
+	connections
+	{
+		"OnIn" "button_parentOpen0-1"
+		"OnOut" "button_parentClose0-1"
+		"OnIn" "red_spriteHideSprite0-1"
+		"OnOut" "red_spriteShowSprite0-1"
+		"OnIn" "green_spriteShowSprite0-1"
+		"OnOut" "green_spriteHideSprite0-1"
+		"OnIn" "button_baseSkin10-1"
+		"OnOut" "button_baseSkin00-1"
+		"OnIn" "on_pressedTrigger0-1"
+		"OnOut" "on_resetTrigger0-1"
+	}
+	solid
+	{
+		"id" "277"
+		side
+		{
+			"id" "18"
+			"plane" "(0 4 5) (8 4 5) (8 -4 5)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 4 5"
+				"point" "1 8 4 5"
+				"point" "2 8 -4 5"
+				"point" "3 0 -4 5"
+			}
+			"material" "TOOLS/TOOLSINVISIBLE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "17"
+			"plane" "(0 -4 -7) (8 -4 -7) (8 4 -7)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 -4 -7"
+				"point" "1 8 -4 -7"
+				"point" "2 8 4 -7"
+				"point" "3 0 4 -7"
+			}
+			"material" "TOOLS/TOOLSINVISIBLE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "16"
+			"plane" "(0 4 5) (0 -4 5) (0 -4 -7)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 0 4 5"
+				"point" "1 0 -4 5"
+				"point" "2 0 -4 -7"
+				"point" "3 0 4 -7"
+			}
+			"material" "TOOLS/TOOLSINVISIBLE"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "15"
+			"plane" "(8 4 -7) (8 -4 -7) (8 -4 5)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 8 4 -7"
+				"point" "1 8 -4 -7"
+				"point" "2 8 -4 5"
+				"point" "3 8 4 5"
+			}
+			"material" "TOOLS/TOOLSINVISIBLE"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "14"
+			"plane" "(8 4 5) (0 4 5) (0 4 -7)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 8 4 5"
+				"point" "1 0 4 5"
+				"point" "2 0 4 -7"
+				"point" "3 8 4 -7"
+			}
+			"material" "TOOLS/TOOLSINVISIBLE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "13"
+			"plane" "(8 -4 -7) (0 -4 -7) (0 -4 5)"
+			point_data
+			{
+				"numpts" "4"
+				"point" "0 8 -4 -7"
+				"point" "1 0 -4 -7"
+				"point" "2 0 -4 5"
+				"point" "3 8 -4 5"
+			}
+			"material" "TOOLS/TOOLSINVISIBLE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3000]"
+	}
+}
+entity
+{
+	"id" "374"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "on_pressed"
+	connections
+	{
+		"OnTrigger" "proxyProxyRelay10-1"
+	}
+	"origin" "8 -8 16"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "391"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "on_reset"
+	connections
+	{
+		"OnTrigger" "proxyProxyRelay20-1"
+	}
+	"origin" "8 8 16"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "413"
+	"classname" "func_instance_io_proxy"
+	"targetname" "proxy"
+	connections
+	{
+		"OnProxyRelay" "resetTrigger0-1"
+	}
+	"origin" "8 -8 32"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "441"
+	"classname" "func_instance_parms"
+	"origin" "8 8 32"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+entity
+{
+	"id" "458"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "reset"
+	connections
+	{
+		"OnTrigger" "buttonPressOut0-1"
+	}
+	"origin" "8 0 48"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3500]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

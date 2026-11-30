@@ -1,0 +1,279 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10992"
+	"mapversion" "17"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "1"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(-10.5643 -59.4402 -9.7905)"
+			"angle" "[1.19996 60.9999 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(464.21 343.807 65254)"
+			"zoom" "0.622078"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65932.3 372.632 28.7528)"
+			"zoom" "0.120564"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(520.593 392.821 -199.51)"
+			"zoom" "0.895796"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "17"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_black_nofog"
+}
+entity
+{
+	"id" "241"
+	"classname" "func_instance_parms"
+	"parm1" "$brightness integer 300"
+	"parm2" "$shadow_freeze_mode integer 1"
+	"origin" "0 -8 -24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "338"
+	"classname" "func_instance_io_proxy"
+	"targetname" "proxy"
+	connections
+	{
+		"OnProxyRelay" "turnoffTrigger0-1"
+		"OnProxyRelay" "turnonTrigger0-1"
+	}
+	"origin" "0 -24 -24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "347"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "turnon"
+	connections
+	{
+		"OnTrigger" "lightTurnOn0-1"
+	}
+	"origin" "8 -8 -8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "358"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "turnoff"
+	connections
+	{
+		"OnTrigger" "lightTurnOff0-1"
+	}
+	"origin" "-8 -8 -8"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "473"
+	"classname" "beam_spotlight"
+	"angles" "75 270 -89.9999"
+	"hdrcolorscale" "1"
+	"maxspeed" "100"
+	"rendercolor" "237 233 213"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "64"
+	"origin" "0 -36 -5"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props_lights/wall_light_old.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"scale" "1 1 1"
+	"skin" "0"
+	"solid" "6"
+	"uniformscale" "1"
+	"origin" "0 0 0"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "25"
+	"classname" "light_spot"
+	"_castentityshadow" "1"
+	"_cone" "60"
+	"_constant_attn" "0"
+	"_directmode" "0"
+	"_distance" "0"
+	"_exponent" "1"
+	"_fifty_percent_distance" "200"
+	"_hard_radius_override" "0"
+	"_hard_radius_threshold" "32"
+	"_hardfalloff" "0"
+	"_indirectmode" "1"
+	"_initialshadowsize" "3"
+	"_inner_cone" "25"
+	"_light" "237 233 213 $brightness"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_linear_attn" "0"
+	"_nocubemapsprite" "1"
+	"_quadratic_attn" "1"
+	"_removeaftercompile" "0"
+	"_shadoworiginoffset" "0 0 0"
+	"_specularmode" "0"
+	"_zero_percent_distance" "400"
+	"angles" "-80 270 89.9997"
+	"fadetickinterval" "0.1"
+	"nearz" "4.0"
+	"pitch" "-80"
+	"spawnflags" "0"
+	"style" "0"
+	"origin" "0 -36 -6"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "222"
+	"classname" "light_rt_spot"
+	"_castdynamicgeometryshadows" "1"
+	"_castentityshadow" "1"
+	"_cone" "60"
+	"_constant_attn" "0"
+	"_directmode" "2"
+	"_distance" "0"
+	"_exponent" "1"
+	"_fifty_percent_distance" "200"
+	"_hard_radius_override" "0"
+	"_hard_radius_threshold" "32"
+	"_hardfalloff" "0"
+	"_indirectmode" "0"
+	"_initialshadowsize" "4"
+	"_inner_cone" "15"
+	"_light" "237 233 213 $brightness"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_linear_attn" "0"
+	"_nocubemapsprite" "1"
+	"_quadratic_attn" "1"
+	"_removeaftercompile" "0"
+	"_shadowfreezemode" "$shadow_freeze_mode"
+	"_shadoworiginoffset" "0 0 0"
+	"_specularmode" "2"
+	"_volumetricmode" "2"
+	"_zero_percent_distance" "400"
+	"angles" "-80 270 89.9997"
+	"fadetickinterval" "0.1"
+	"nearz" "20"
+	"pitch" "-80"
+	"slopescale" "1.0"
+	"spawnflags" "3"
+	"style" "0"
+	"targetname" "light"
+	"textureframe" "0"
+	"volumetric_density" "0.015"
+	"volumetric_lightscale" "1.0"
+	"origin" "0 -36 -2"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}
