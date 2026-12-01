@@ -1,0 +1,244 @@
+versioninfo
+{
+	"editorextension" "strata"
+	"editorversion" "400"
+	"editorbuild" "10992"
+	"mapversion" "3"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "1"
+	"nGridSpacing" "8"
+	"bShow3DGrid" "0"
+	"nInstanceVisibility" "2"
+	views
+	{
+		v0
+		{
+			"3d" "1"
+			"position" "(36.4263 134.029 154.141)"
+			"angle" "[36.8 -113.2 0]"
+		}
+		v1
+		{
+			"3d" "0"
+			"position" "(-0.539712 14.4669 65536)"
+			"zoom" "6.65583"
+		}
+		v2
+		{
+			"3d" "0"
+			"position" "(65536 15.2903 9.5144)"
+			"zoom" "7.987"
+		}
+		v3
+		{
+			"3d" "0"
+			"position" "(15.2116 -65536 30.0061)"
+			"zoom" "9.5844"
+		}
+	}
+}
+world
+{
+	"id" "1"
+	"mapversion" "3"
+	"classname" "worldspawn"
+	"skyname" "sky_black_nofog"
+	"maxpropscreenwidth" "-1"
+	"detailvbsp" "detail.vbsp"
+	"detailmaterial" "detail/detailsprites"
+	"maxblobcount" "250"
+	"maxprojectedtextures" "8"
+}
+entity
+{
+	"id" "2"
+	"classname" "prop_dynamic"
+	"AllowSilentDissolve" "1"
+	"angles" "0 0 0"
+	"animateeveryframe" "1"
+	"body" "0"
+	"disablebonefollowers" "0"
+	"disablereceiveshadows" "0"
+	"disableshadowdepth" "0"
+	"explodedamage" "0"
+	"explodemagnitude" "0"
+	"exploderadius" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"glowcolor" "255 255 255"
+	"glowdist" "1024"
+	"health" "0"
+	"holdanimation" "1"
+	"maxanimtime" "10"
+	"minanimtime" "5"
+	"minhealthdmg" "0"
+	"model" "models/a4_destruction/wallpanel_256_edest.mdl"
+	"modelscale" "1"
+	"performancemode" "0"
+	"physdamagescale" "1.0"
+	"pressuredelay" "0"
+	"randomanimation" "0"
+	"renderamt" "255"
+	"rendercolor" "0 0 0"
+	"renderfx" "0"
+	"rendermode" "0"
+	"skin" "0"
+	"solid" "6"
+	"spawnflags" "0"
+	"startdisabled" "0"
+	"suppressanimsounds" "0"
+	"targetname" "crumbling_wall"
+	"origin" "-128 0 -128"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 15000]"
+	}
+}
+entity
+{
+	"id" "22"
+	"classname" "logic_case"
+	"angles" "0 0 0"
+	"MultipleCasesAllowed" "0"
+	"targetname" "anim_case"
+	connections
+	{
+		"OnCase01" "crumbling_wallSetAnimationanim10-1"
+		"OnCase07" "crumbling_wallSetAnimationanim100-1"
+		"OnCase02" "crumbling_wallSetAnimationanim20-1"
+		"OnCase03" "crumbling_wallSetAnimationanim30-1"
+		"OnCase04" "crumbling_wallSetAnimationanim40-1"
+		"OnCase05" "crumbling_wallSetAnimationanim60-1"
+		"OnCase06" "crumbling_wallSetAnimationanim90-1"
+	}
+	"origin" "0 8 0"
+	editor
+	{
+		"color" "0 100 250"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "84"
+	"classname" "logic_timer"
+	"angles" "0 0 0"
+	"lowerrandombound" "$min_time"
+	"spawnflags" "0"
+	"startdisabled" "$start_disabled"
+	"targetname" "anim_timer"
+	"upperrandombound" "$max_time"
+	"userandomtime" "1"
+	connections
+	{
+		"OnTimer" "anim_casePickRandom0-1"
+	}
+	"origin" "0 8 16"
+	editor
+	{
+		"color" "0 100 250"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "103"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "enable"
+	connections
+	{
+		"OnTrigger" "anim_timerEnable0-1"
+	}
+	"origin" "-8 8 32"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "122"
+	"classname" "comp_relay"
+	"ctrl_type" "0"
+	"ctrl_value" "1"
+	"delay" "0.0"
+	"targetname" "disable"
+	connections
+	{
+		"OnTrigger" "anim_timerDisable0-1"
+	}
+	"origin" "8 8 32"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "167"
+	"classname" "func_instance_parms"
+	"parm1" "$min_time float 10"
+	"parm2" "$start_disabled boolean 0"
+	"parm3" "$max_time float 20"
+	"origin" "8 8 48"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "180"
+	"classname" "func_instance_io_proxy"
+	"spawnflags" "0"
+	"targetname" "proxy"
+	connections
+	{
+		"OnProxyRelay" "disableTrigger0-1"
+		"OnProxyRelay" "enableTrigger0-1"
+	}
+	"origin" "-8 8 48"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}
