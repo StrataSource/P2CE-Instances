@@ -3,7 +3,7 @@ versioninfo
 	"editorextension" "strata"
 	"editorversion" "400"
 	"editorbuild" "10992"
-	"mapversion" "72"
+	"mapversion" "74"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,25 +23,25 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(138.111 -451.826 170.057)"
-			"angle" "[8.39995 103.6 0]"
+			"position" "(64.5216 -203.622 249.643)"
+			"angle" "[-19.6001 111.6 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(-3.9881 -36.6646 65536)"
+			"position" "(-3.9881 -36.6646 0)"
 			"zoom" "7.98697"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65536 -5.04053 92.6473)"
+			"position" "(0 -5.04053 92.6473)"
 			"zoom" "5.54655"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(348.263 320 82.4904)"
+			"position" "(348.263 0 82.4904)"
 			"zoom" "0.895796"
 		}
 	}
@@ -49,7 +49,7 @@ viewsettings
 world
 {
 	"id" "1"
-	"mapversion" "72"
+	"mapversion" "74"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -214,7 +214,7 @@ entity
 	"file" "p2ce-instances/lights/vol_underground_lamp_01.vmf"
 	"fixup_style" "0"
 	"replace01" "$brightness 500"
-	"replace02" "$shadow_freeze_mode ???"
+	"replace02" "$shadow_freeze_mode 1"
 	"targetname" "dynamic_light"
 	"origin" "19.6702 -72.8207 282"
 	editor

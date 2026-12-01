@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10985"
-	"mapversion" "58"
+	"editorbuild" "10835"
+	"mapversion" "62"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -21,7 +21,7 @@ viewsettings
 	"bSnapToGrid" "1"
 	"bShowGrid" "1"
 	"bShowLogicalGrid" "1"
-	"nGridSpacing" "32"
+	"nGridSpacing" "4"
 	"bShow3DGrid" "0"
 	"nInstanceVisibility" "2"
 	views
@@ -29,33 +29,33 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(70.9612 156.375 98.6653)"
-			"angle" "[12.4 -105.19 0]"
+			"position" "(-11.4149 54.4468 56.2564)"
+			"angle" "[22.7998 -97.1992 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(87.686 111.303 65536)"
-			"zoom" "0.866814"
+			"position" "(-0.420139 18.124 65536)"
+			"zoom" "19.3668"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65536 147.896 103.985)"
-			"zoom" "1.49276"
+			"position" "(65536 7.56754 22.7772)"
+			"zoom" "3.85175"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(35.6452 0 32.4955)"
-			"zoom" "7.98704"
+			"position" "(-6.69128 -65536 25.7152)"
+			"zoom" "13.8015"
 		}
 	}
 }
 world
 {
 	"id" "1"
-	"mapversion" "58"
+	"mapversion" "62"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -82,6 +82,7 @@ entity
 		"OnRegisteredActivate2" "!activatorClearParent0.4-1"
 		"OnRegisteredActivate3" "!activatorPlayLock1.5-1"
 		"OnRegisteredActivate3" "!activatorDisablePickup0-1"
+		"OnRegisteredActivate2" "!activatorEnablePickup0.5-1"
 	}
 	"origin" "0 8 8"
 	editor
@@ -349,8 +350,8 @@ entity
 		"OnStartTouch" "plug_sparksSparkOnce0-1"
 		"OnStartTouch" "plugSetAnimationattach0-1"
 		"OnStartTouch" "!activatorDisableMotion0-1"
-		"OnStartTouch" "!activatorSetParentplug0-1"
-		"OnStartTouch" "!activatorSetParentAttachmentsphere_attach0.01-1"
+		"OnStartTouch" "!activatorSetParentplug0.01-1"
+		"OnStartTouch" "!activatorSetParentAttachmentsphere_attach0.02-1"
 		"OnStartTouch" "!activatorSpeakResponseConceptTLK_SOCKET_POWERED0-1"
 		"OnStartTouch" "!activatorPlayAttach0-1"
 		"OnStartTouch" "!selfDisable0.01-1"
@@ -358,7 +359,7 @@ entity
 		"OnStartTouch" "closeDisable0-1"
 		"OnStartTouch" "openDisable0-1"
 		"OnStartTouch" "ejectEnable0-1"
-		"OnStartTouch" "lock_rlTrigger0-1"
+		"OnStartTouch" "lock_rlTrigger0.01-1"
 		"OnStartTouch" "sphere_activatorRegisterEntity!activator0-1"
 	}
 	solid
@@ -642,7 +643,7 @@ entity
 	"classname" "logic_relay"
 	"angles" "0 0 0"
 	"spawnflags" "0"
-	"startdisabled" "0"
+	"startdisabled" "$lock_after_plugged"
 	"targetname" "unplug_rl"
 	connections
 	{

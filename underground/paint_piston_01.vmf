@@ -2,8 +2,8 @@ versioninfo
 {
 	"editorextension" "strata"
 	"editorversion" "400"
-	"editorbuild" "10812"
-	"mapversion" "20"
+	"editorbuild" "10835"
+	"mapversion" "21"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -23,25 +23,25 @@ viewsettings
 		v0
 		{
 			"3d" "1"
-			"position" "(-181.689 -2.68933 -16.5369)"
-			"angle" "[3.99969 0.805112 0]"
+			"position" "(-146.473 184.71 -121.304)"
+			"angle" "[-5.99998 -45.9949 0]"
 		}
 		v1
 		{
 			"3d" "0"
-			"position" "(-8 8 65536)"
+			"position" "(-8 8 0)"
 			"zoom" "4.62211"
 		}
 		v2
 		{
 			"3d" "0"
-			"position" "(65536 6.40741 -68.4062)"
+			"position" "(0 6.40741 -68.4062)"
 			"zoom" "5.54652"
 		}
 		v3
 		{
 			"3d" "0"
-			"position" "(-8 -65536 -72)"
+			"position" "(-8 0 -72)"
 			"zoom" "3.85176"
 		}
 	}
@@ -49,7 +49,7 @@ viewsettings
 world
 {
 	"id" "1"
-	"mapversion" "20"
+	"mapversion" "21"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -1029,6 +1029,7 @@ entity
 		"OnTrigger" "piston_doorOpen0.01-1"
 		"OnTrigger" "piston_hurtEnable0-1"
 		"OnTrigger" "piston_doorUnlock0-1"
+		"OnTrigger" "piston_doorSetSpeed1500-1"
 	}
 	"origin" "8 8 -72"
 	editor
@@ -1054,6 +1055,7 @@ entity
 		"OnTrigger" "piston_doorClose0-1"
 		"OnTrigger" "up_sfxStopSound0-1"
 		"OnTrigger" "down_sfxStopSound0-1"
+		"OnTrigger" "piston_doorSetSpeed400-1"
 	}
 	"origin" "-8 8 -72"
 	editor
